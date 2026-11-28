@@ -59,7 +59,7 @@ The photo-count threshold is what keeps the proposal list from fragmenting. Thre
 |---|---|---|
 | Christmas | 24 to 26 December | |
 | New Year | 31 December to 1 January | |
-| Lunar New Year (Tết) | From 2 days before to the 5th day | The first day comes from a fixed table for 2000 to 2050 (`LunarNewYearTable`), not from lunar-calendar maths at run time |
+| Lunar New Year (Tết) | From 2 days before to the 5th day | The first day comes from a fixed table for 2000 to 2050 (`LunarNewYearTable`), not from lunar-calendar maths at run time. The table follows Vietnam, which differs from China by one day in 2007 and 2030 |
 | Halloween | 31 October | Tagged only when content labels support it |
 | Birthday | No calendar | Recognised by content only (cake, candles) |
 
