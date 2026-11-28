@@ -36,3 +36,12 @@ func photos(
         )
     }
 }
+
+extension Place {
+    static let shanghai = GeoPoint(latitude: 31.2304, longitude: 121.4737)
+    static let xian = GeoPoint(latitude: 34.3416, longitude: 108.9398)
+    /// About 150 km north of Sydney.
+    static let newcastle = GeoPoint(latitude: -32.9283, longitude: 151.7817)
+    /// About 7 km east of central Sydney.
+    static let bondi = GeoPoint(latitude: -33.8908, longitude: 151.2743)
+}
