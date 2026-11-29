@@ -30,6 +30,13 @@ Write everything that belongs to the repo in English: documents, code, identifie
 - Test with Swift Testing (`@Test`, `#expect`). Write tests first for everything in `LumiCore`. Fixtures live in `fixtures/`.
 - Algorithm thresholds (distances, time gaps, minimum photo counts) live in `GroupingConfig`, not scattered through the code.
 
+## Design skills
+
+`.claude/skills/` holds third-party agent skills, vendored unchanged from their upstream repositories (sources and commits are pinned in `skills-lock.json`). Do not edit them by hand.
+
+- `design-dna` and `motion-design` apply to Lumi: use them for mockups, `DESIGN.md` and the motion spec.
+- `gsap-*` and `threejs-*` are for web pages. They apply to HTML mockups, prototypes and a future landing page, never to the SwiftUI app, which takes no third-party libraries.
+
 ## Commands
 
 ```bash
