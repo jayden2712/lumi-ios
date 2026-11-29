@@ -7,7 +7,7 @@ let package = Package(
         .library(name: "LumiCore", targets: ["LumiCore"])
     ],
     targets: [
-        .target(name: "LumiCore"),
+        .target(name: "LumiCore", resources: [.copy("Resources/cities.tsv")]),
         .testTarget(name: "LumiCoreTests", dependencies: ["LumiCore"]),
     ],
     swiftLanguageModes: [.v6]

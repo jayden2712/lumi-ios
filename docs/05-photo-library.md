@@ -97,4 +97,6 @@ Apple's service for turning coordinates into place names has to call Apple's ser
 
 - Licence: Creative Commons Attribution 4.0. GeoNames must be credited on the app's About screen.
 - Consequence: place names are specific to the city or town, not to a street or landmark ("the Great Wall"). That is enough for an album name.
+- The bundled table has 34,006 places and is about 1.7 MB. It does not include small suburbs: Bondi, for example, is below the 15,000 threshold, so photos there resolve to a larger neighbour or to Sydney. Switching to the GeoNames `cities5000` set (about 69,000 places) would add most suburbs at roughly twice the size; `tools/build_cities.py` accepts either file.
+- Source and licence details are in `NOTICE.md`.
 - If landmark-level names are wanted later, lookup through Apple could be offered as an opt-in setting, and that would be a new decision needing the repo owner's agreement.
