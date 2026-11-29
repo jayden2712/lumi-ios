@@ -1,5 +1,21 @@
 import Foundation
 
+/// A city that some of an event's photos were taken in.
+public struct EventPlace: Sendable, Hashable, Codable {
+    /// GeoNames id.
+    public var cityID: Int
+    public var cityName: String
+    public var countryCode: String
+    public var photoCount: Int
+
+    public init(cityID: Int, cityName: String, countryCode: String, photoCount: Int) {
+        self.cityID = cityID
+        self.cityName = cityName
+        self.countryCode = countryCode
+        self.photoCount = photoCount
+    }
+}
+
 /// A group of photos that belong to the same real-world occasion.
 public struct PhotoEvent: Sendable, Hashable, Codable {
     public enum Kind: String, Sendable, Hashable, Codable {
@@ -19,6 +35,19 @@ public struct PhotoEvent: Sendable, Hashable, Codable {
     public var dayCount: Int
     /// Farthest any photo in the event is from home, when home is known.
     public var distanceFromHomeKm: Double?
+    /// Local calendar day of the first and last photo. Filled in by `EventBuilder`.
+    public var startDay: CivilDate?
+    public var endDay: CivilDate?
+    /// Average position of the located photos. Filled in by `EventBuilder`.
+    public var center: GeoPoint?
+    /// Cities the photos were taken in, most photos first. Filled in by `EventBuilder`.
+    public var places: [EventPlace] = []
+    /// The holiday this event coincides with, if any. Filled in by `EventBuilder`.
+    public var holiday: Holiday?
+    /// Dominant content themes, strongest first. Filled in by `EventBuilder`.
+    public var themes: [ThemeMatch] = []
+    /// 0...1. Orders proposals and hides weak ones. Filled in by `EventBuilder`.
+    public var confidence: Double = 0
 
     public init(
         kind: Kind,

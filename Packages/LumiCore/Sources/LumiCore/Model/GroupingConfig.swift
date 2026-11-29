@@ -25,6 +25,11 @@ public struct GroupingConfig: Sendable, Hashable, Codable {
     public var themeMinShare: Double = 0.3
     /// Labels below this confidence are ignored.
     public var labelMinConfidence: Double = 0.6
+    /// A photo is named after the largest city within this distance.
+    public var placeRadiusKm: Double = 30
+    /// A trip takes a holiday's name only when more than this share of its
+    /// photos were taken during the holiday.
+    public var tripHolidayMinShare: Double = 0.5
 
     public init() {}
 

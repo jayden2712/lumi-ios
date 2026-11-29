@@ -70,6 +70,14 @@ Rules:
 - For a holiday at home the photo threshold drops to `holidayMinPhotos` (default 8), because people want a Christmas album even if they took few photos.
 - Matching content labels (Christmas tree, fireworks) raise `confidence` but are not required. The calendar is enough.
 
+Implementation notes (`EventBuilder`):
+
+- A cluster belongs to a holiday when more than half of its photos fall on that holiday's local days. The clusters of one holiday are merged first and the photo threshold is applied to the merged event.
+- A trip carries a holiday only when more than `tripHolidayMinShare` of its photos (default 50%) were taken during it.
+- A photo is named after the largest city within `placeRadiusKm` (default 30 km), falling back to the nearest city within 100 km.
+
+Known limit: a single photo located at home in the middle of a trip (for example one received from someone at home that carries its own GPS) closes the trip and starts a new one. Whether this matters in practice is to be checked on a real library in M2.
+
 The holiday table is data, not code: adding an occasion (Mid-Autumn Festival, Easter, Australian public holidays) needs no change to the algorithm.
 
 ### 6. Find themes (`ThemeResolver`)
