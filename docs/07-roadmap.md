@@ -20,19 +20,21 @@ Because there is no Mac yet, the actual order is **M1, D1**, then M0 once a mach
 
 Write tests first, taking cases from `fixtures/`. The case list is at the end of [04-grouping-and-naming.md](04-grouping-and-naming.md).
 
-- [ ] `Package.swift`, one sample test, GitHub Actions running `swift test` on Linux or Windows.
-- [ ] `GeoPoint`, `Distance` (haversine), `PhotoRecord`, `GroupingConfig`.
-- [ ] `Gazetteer`: load the city table, grid index, nearest-city lookup. Include the script that builds `cities.tsv` from GeoNames data.
-- [ ] `HomeDetector`.
-- [ ] `TripSegmenter`, including absorbing photos without coordinates.
-- [ ] `DayEventSegmenter`.
-- [ ] `HolidayCalendar`, `LunarNewYearTable`.
-- [ ] `LabelTaxonomy` (provisional, with assumed labels), `ThemeResolver`.
-- [ ] `EventBuilder`: chain the steps, compute `confidence`, produce `stableKey`.
-- [ ] `AlbumNamer` in English and Vietnamese, with duplicate-name handling.
-- [ ] A small command-line tool, `lumi-preview`: read a JSON file of `[PhotoRecord]` and print the proposed albums. Used to eyeball results.
+- [x] `Package.swift`, one sample test, GitHub Actions running `swift test` on Linux or Windows.
+- [x] `GeoPoint`, `Distance` (haversine), `PhotoRecord`, `GroupingConfig`.
+- [x] `Gazetteer`: load the city table, grid index, nearest-city lookup. Include the script that builds `cities.tsv` from GeoNames data.
+- [x] `HomeDetector`.
+- [x] `TripSegmenter`, including absorbing photos without coordinates.
+- [x] `DayEventSegmenter`.
+- [x] `HolidayCalendar`, `LunarNewYearTable`.
+- [x] `LabelTaxonomy` (provisional, with assumed labels), `ThemeResolver`.
+- [x] `EventBuilder`: chain the steps, compute `confidence`, produce `stableKey`.
+- [x] `AlbumNamer` in English and Vietnamese, with duplicate-name handling.
+- [x] A small command-line tool, `lumi-preview`: read a JSON file of `[PhotoRecord]` and print the proposed albums. Used to eyeball results.
 
 Done when: every fixture case passes; LumiCore coverage is at least 90%; 50,000 records are processed within a few seconds.
+
+Status (29 November 2026): done. 171 tests pass on Linux in CI, line coverage of `LumiCore` is 98.5%, and 50,000 records build in about one second. Not yet run on Windows itself. The fixture cases are written as tests; `fixtures/sample-library.json` adds one end-to-end library with its expected albums. Case 8 (stable keys after adding photos) is covered at the naming level.
 
 One optional task well worth doing in this milestone: export the metadata of the repo owner's real photo library (dates and coordinates, no images) to JSON and run `lumi-preview` on it. On Windows it can come from the photo copies in iCloud for Windows or from photos copied over a cable, reading EXIF with a script. The result shows whether the default thresholds fit real shooting habits before a single line of iOS code is written. That JSON file contains the home coordinates, so it is not committed to the repo.
 

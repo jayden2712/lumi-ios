@@ -8,6 +8,7 @@ let package = Package(
     ],
     targets: [
         .target(name: "LumiCore", resources: [.copy("Resources/cities.tsv")]),
+        .executableTarget(name: "lumi-preview", dependencies: ["LumiCore"]),
         .testTarget(name: "LumiCoreTests", dependencies: ["LumiCore"]),
     ],
     swiftLanguageModes: [.v6]

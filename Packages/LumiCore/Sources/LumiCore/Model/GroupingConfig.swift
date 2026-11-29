@@ -21,6 +21,9 @@ public struct GroupingConfig: Sendable, Hashable, Codable {
     public var eventMinPhotos: Int = 15
     /// Minimum photos for a holiday at home to be proposed.
     public var holidayMinPhotos: Int = 8
+    /// A cluster smaller than this does not join a holiday event, so a stray
+    /// everyday photo during a week-long holiday stays out of the album.
+    public var holidayClusterMinPhotos: Int = 3
     /// Share of an event's photos that must carry a theme for it to apply.
     public var themeMinShare: Double = 0.3
     /// Labels below this confidence are ignored.

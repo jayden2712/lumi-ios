@@ -1,0 +1,7271 @@
+[
+ {
+  "id": "everyday-000-000",
+  "takenAt": "2025-12-01T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-001-000",
+  "takenAt": "2025-12-03T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-002-000",
+  "takenAt": "2025-12-05T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-003-000",
+  "takenAt": "2025-12-07T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-004-000",
+  "takenAt": "2025-12-09T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-005-000",
+  "takenAt": "2025-12-11T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-006-000",
+  "takenAt": "2025-12-13T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-007-000",
+  "takenAt": "2025-12-15T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-008-000",
+  "takenAt": "2025-12-17T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "japan-000",
+  "takenAt": "2025-12-20T01:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": true,
+  "location": {
+   "latitude": 35.6742,
+   "longitude": 139.6479
+  }
+ },
+ {
+  "id": "japan-001",
+  "takenAt": "2025-12-20T05:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.677,
+   "longitude": 139.6499
+  }
+ },
+ {
+  "id": "japan-002",
+  "takenAt": "2025-12-20T09:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6754,
+   "longitude": 139.6519
+  }
+ },
+ {
+  "id": "japan-003",
+  "takenAt": "2025-12-20T13:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6782,
+   "longitude": 139.6487
+  }
+ },
+ {
+  "id": "japan-004",
+  "takenAt": "2025-12-20T17:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6766,
+   "longitude": 139.6507
+  }
+ },
+ {
+  "id": "japan-005",
+  "takenAt": "2025-12-20T21:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.675,
+   "longitude": 139.6527
+  }
+ },
+ {
+  "id": "japan-006",
+  "takenAt": "2025-12-21T01:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6778,
+   "longitude": 139.6495
+  }
+ },
+ {
+  "id": "japan-007",
+  "takenAt": "2025-12-21T05:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6762,
+   "longitude": 139.6515
+  }
+ },
+ {
+  "id": "japan-008",
+  "takenAt": "2025-12-21T09:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6746,
+   "longitude": 139.6483
+  }
+ },
+ {
+  "id": "japan-009",
+  "takenAt": "2025-12-21T13:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6774,
+   "longitude": 139.6503
+  }
+ },
+ {
+  "id": "japan-010",
+  "takenAt": "2025-12-21T17:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": true,
+  "location": {
+   "latitude": 35.6758,
+   "longitude": 139.6523
+  }
+ },
+ {
+  "id": "japan-011",
+  "takenAt": "2025-12-21T21:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6742,
+   "longitude": 139.6491
+  }
+ },
+ {
+  "id": "japan-012",
+  "takenAt": "2025-12-22T01:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.677,
+   "longitude": 139.6511
+  }
+ },
+ {
+  "id": "japan-013",
+  "takenAt": "2025-12-22T05:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6754,
+   "longitude": 139.6479
+  }
+ },
+ {
+  "id": "japan-014",
+  "takenAt": "2025-12-22T09:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6782,
+   "longitude": 139.6499
+  }
+ },
+ {
+  "id": "japan-015",
+  "takenAt": "2025-12-22T13:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6766,
+   "longitude": 139.6519
+  }
+ },
+ {
+  "id": "japan-016",
+  "takenAt": "2025-12-22T17:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.675,
+   "longitude": 139.6487
+  }
+ },
+ {
+  "id": "japan-017",
+  "takenAt": "2025-12-22T21:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6778,
+   "longitude": 139.6507
+  }
+ },
+ {
+  "id": "japan-018",
+  "takenAt": "2025-12-23T01:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6762,
+   "longitude": 139.6527
+  }
+ },
+ {
+  "id": "japan-019",
+  "takenAt": "2025-12-23T05:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6746,
+   "longitude": 139.6495
+  }
+ },
+ {
+  "id": "japan-020",
+  "takenAt": "2025-12-23T09:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": true,
+  "location": {
+   "latitude": 35.6774,
+   "longitude": 139.6515
+  }
+ },
+ {
+  "id": "japan-021",
+  "takenAt": "2025-12-23T13:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6758,
+   "longitude": 139.6483
+  }
+ },
+ {
+  "id": "japan-022",
+  "takenAt": "2025-12-23T17:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6742,
+   "longitude": 139.6503
+  }
+ },
+ {
+  "id": "japan-023",
+  "takenAt": "2025-12-23T21:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.677,
+   "longitude": 139.6523
+  }
+ },
+ {
+  "id": "japan-024",
+  "takenAt": "2025-12-24T01:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6754,
+   "longitude": 139.6491
+  }
+ },
+ {
+  "id": "japan-025",
+  "takenAt": "2025-12-24T05:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6782,
+   "longitude": 139.6511
+  }
+ },
+ {
+  "id": "japan-026",
+  "takenAt": "2025-12-24T09:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6766,
+   "longitude": 139.6479
+  }
+ },
+ {
+  "id": "japan-027",
+  "takenAt": "2025-12-24T13:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.675,
+   "longitude": 139.6499
+  }
+ },
+ {
+  "id": "japan-028",
+  "takenAt": "2025-12-24T17:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6778,
+   "longitude": 139.6519
+  }
+ },
+ {
+  "id": "japan-029",
+  "takenAt": "2025-12-24T21:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6762,
+   "longitude": 139.6487
+  }
+ },
+ {
+  "id": "japan-030",
+  "takenAt": "2025-12-25T01:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": true,
+  "location": {
+   "latitude": 35.6746,
+   "longitude": 139.6507
+  }
+ },
+ {
+  "id": "japan-031",
+  "takenAt": "2025-12-25T05:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6774,
+   "longitude": 139.6527
+  }
+ },
+ {
+  "id": "japan-032",
+  "takenAt": "2025-12-25T09:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6758,
+   "longitude": 139.6495
+  }
+ },
+ {
+  "id": "japan-033",
+  "takenAt": "2025-12-25T13:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6742,
+   "longitude": 139.6515
+  }
+ },
+ {
+  "id": "japan-034",
+  "takenAt": "2025-12-25T17:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.677,
+   "longitude": 139.6483
+  }
+ },
+ {
+  "id": "japan-035",
+  "takenAt": "2025-12-25T21:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6754,
+   "longitude": 139.6503
+  }
+ },
+ {
+  "id": "japan-036",
+  "takenAt": "2025-12-26T01:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6782,
+   "longitude": 139.6523
+  }
+ },
+ {
+  "id": "japan-037",
+  "takenAt": "2025-12-26T05:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6766,
+   "longitude": 139.6491
+  }
+ },
+ {
+  "id": "japan-038",
+  "takenAt": "2025-12-26T09:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.675,
+   "longitude": 139.6511
+  }
+ },
+ {
+  "id": "japan-039",
+  "takenAt": "2025-12-26T13:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6778,
+   "longitude": 139.6479
+  }
+ },
+ {
+  "id": "japan-040",
+  "takenAt": "2025-12-26T17:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": true,
+  "location": {
+   "latitude": 35.6762,
+   "longitude": 139.6499
+  }
+ },
+ {
+  "id": "japan-041",
+  "takenAt": "2025-12-26T21:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6746,
+   "longitude": 139.6519
+  }
+ },
+ {
+  "id": "japan-042",
+  "takenAt": "2025-12-27T01:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6774,
+   "longitude": 139.6487
+  }
+ },
+ {
+  "id": "japan-043",
+  "takenAt": "2025-12-27T05:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6758,
+   "longitude": 139.6507
+  }
+ },
+ {
+  "id": "japan-044",
+  "takenAt": "2025-12-27T09:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6742,
+   "longitude": 139.6527
+  }
+ },
+ {
+  "id": "japan-045",
+  "takenAt": "2025-12-27T13:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.677,
+   "longitude": 139.6495
+  }
+ },
+ {
+  "id": "japan-046",
+  "takenAt": "2025-12-27T17:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6754,
+   "longitude": 139.6515
+  }
+ },
+ {
+  "id": "japan-047",
+  "takenAt": "2025-12-27T21:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6782,
+   "longitude": 139.6483
+  }
+ },
+ {
+  "id": "japan-048",
+  "takenAt": "2025-12-28T01:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6766,
+   "longitude": 139.6503
+  }
+ },
+ {
+  "id": "japan-049",
+  "takenAt": "2025-12-28T05:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.675,
+   "longitude": 139.6523
+  }
+ },
+ {
+  "id": "japan-050",
+  "takenAt": "2025-12-28T09:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": true,
+  "location": {
+   "latitude": 35.6778,
+   "longitude": 139.6491
+  }
+ },
+ {
+  "id": "japan-051",
+  "takenAt": "2025-12-28T13:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6762,
+   "longitude": 139.6511
+  }
+ },
+ {
+  "id": "japan-052",
+  "takenAt": "2025-12-28T17:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6746,
+   "longitude": 139.6479
+  }
+ },
+ {
+  "id": "japan-053",
+  "takenAt": "2025-12-28T21:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6774,
+   "longitude": 139.6499
+  }
+ },
+ {
+  "id": "japan-054",
+  "takenAt": "2025-12-29T01:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6758,
+   "longitude": 139.6519
+  }
+ },
+ {
+  "id": "japan-055",
+  "takenAt": "2025-12-29T05:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6742,
+   "longitude": 139.6487
+  }
+ },
+ {
+  "id": "japan-056",
+  "takenAt": "2025-12-29T09:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.677,
+   "longitude": 139.6507
+  }
+ },
+ {
+  "id": "japan-057",
+  "takenAt": "2025-12-29T13:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6754,
+   "longitude": 139.6527
+  }
+ },
+ {
+  "id": "japan-058",
+  "takenAt": "2025-12-29T17:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6782,
+   "longitude": 139.6495
+  }
+ },
+ {
+  "id": "japan-059",
+  "takenAt": "2025-12-29T21:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6766,
+   "longitude": 139.6515
+  }
+ },
+ {
+  "id": "japan-060",
+  "takenAt": "2025-12-30T01:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": true,
+  "location": {
+   "latitude": 35.675,
+   "longitude": 139.6483
+  }
+ },
+ {
+  "id": "japan-061",
+  "takenAt": "2025-12-30T05:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6778,
+   "longitude": 139.6503
+  }
+ },
+ {
+  "id": "japan-062",
+  "takenAt": "2025-12-30T09:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6762,
+   "longitude": 139.6523
+  }
+ },
+ {
+  "id": "japan-063",
+  "takenAt": "2025-12-30T13:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6746,
+   "longitude": 139.6491
+  }
+ },
+ {
+  "id": "japan-064",
+  "takenAt": "2025-12-30T17:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6774,
+   "longitude": 139.6511
+  }
+ },
+ {
+  "id": "japan-065",
+  "takenAt": "2025-12-30T21:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6758,
+   "longitude": 139.6479
+  }
+ },
+ {
+  "id": "japan-066",
+  "takenAt": "2025-12-31T01:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6742,
+   "longitude": 139.6499
+  }
+ },
+ {
+  "id": "japan-067",
+  "takenAt": "2025-12-31T05:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.677,
+   "longitude": 139.6519
+  }
+ },
+ {
+  "id": "japan-068",
+  "takenAt": "2025-12-31T09:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6754,
+   "longitude": 139.6487
+  }
+ },
+ {
+  "id": "japan-069",
+  "takenAt": "2025-12-31T13:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6782,
+   "longitude": 139.6507
+  }
+ },
+ {
+  "id": "japan-070",
+  "takenAt": "2025-12-31T17:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": true,
+  "location": {
+   "latitude": 35.6766,
+   "longitude": 139.6527
+  }
+ },
+ {
+  "id": "japan-071",
+  "takenAt": "2025-12-31T21:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.675,
+   "longitude": 139.6495
+  }
+ },
+ {
+  "id": "japan-072",
+  "takenAt": "2026-01-01T01:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6778,
+   "longitude": 139.6515
+  }
+ },
+ {
+  "id": "japan-073",
+  "takenAt": "2026-01-01T05:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6762,
+   "longitude": 139.6483
+  }
+ },
+ {
+  "id": "japan-074",
+  "takenAt": "2026-01-01T09:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6746,
+   "longitude": 139.6503
+  }
+ },
+ {
+  "id": "japan-075",
+  "takenAt": "2026-01-01T13:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6774,
+   "longitude": 139.6523
+  }
+ },
+ {
+  "id": "japan-076",
+  "takenAt": "2026-01-01T17:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6758,
+   "longitude": 139.6491
+  }
+ },
+ {
+  "id": "japan-077",
+  "takenAt": "2026-01-01T21:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6742,
+   "longitude": 139.6511
+  }
+ },
+ {
+  "id": "japan-078",
+  "takenAt": "2026-01-02T01:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.677,
+   "longitude": 139.6479
+  }
+ },
+ {
+  "id": "japan-079",
+  "takenAt": "2026-01-02T05:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6754,
+   "longitude": 139.6499
+  }
+ },
+ {
+  "id": "japan-080",
+  "takenAt": "2026-01-02T09:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": true,
+  "location": {
+   "latitude": 35.6782,
+   "longitude": 139.6519
+  }
+ },
+ {
+  "id": "japan-081",
+  "takenAt": "2026-01-02T13:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6766,
+   "longitude": 139.6487
+  }
+ },
+ {
+  "id": "japan-082",
+  "takenAt": "2026-01-02T17:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.675,
+   "longitude": 139.6507
+  }
+ },
+ {
+  "id": "japan-083",
+  "takenAt": "2026-01-02T21:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6778,
+   "longitude": 139.6527
+  }
+ },
+ {
+  "id": "japan-084",
+  "takenAt": "2026-01-03T01:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6762,
+   "longitude": 139.6495
+  }
+ },
+ {
+  "id": "japan-085",
+  "takenAt": "2026-01-03T05:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6746,
+   "longitude": 139.6515
+  }
+ },
+ {
+  "id": "japan-086",
+  "takenAt": "2026-01-03T09:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6774,
+   "longitude": 139.6483
+  }
+ },
+ {
+  "id": "japan-087",
+  "takenAt": "2026-01-03T13:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6758,
+   "longitude": 139.6503
+  }
+ },
+ {
+  "id": "japan-088",
+  "takenAt": "2026-01-03T17:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6742,
+   "longitude": 139.6523
+  }
+ },
+ {
+  "id": "japan-089",
+  "takenAt": "2026-01-03T21:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.677,
+   "longitude": 139.6491
+  }
+ },
+ {
+  "id": "japan-090",
+  "takenAt": "2026-01-04T01:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": true,
+  "location": {
+   "latitude": 35.6754,
+   "longitude": 139.6511
+  }
+ },
+ {
+  "id": "japan-091",
+  "takenAt": "2026-01-04T05:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6782,
+   "longitude": 139.6479
+  }
+ },
+ {
+  "id": "japan-092",
+  "takenAt": "2026-01-04T09:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6766,
+   "longitude": 139.6499
+  }
+ },
+ {
+  "id": "japan-093",
+  "takenAt": "2026-01-04T13:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.675,
+   "longitude": 139.6519
+  }
+ },
+ {
+  "id": "japan-094",
+  "takenAt": "2026-01-04T17:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6778,
+   "longitude": 139.6487
+  }
+ },
+ {
+  "id": "japan-095",
+  "takenAt": "2026-01-04T21:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6762,
+   "longitude": 139.6507
+  }
+ },
+ {
+  "id": "japan-096",
+  "takenAt": "2026-01-05T01:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6746,
+   "longitude": 139.6527
+  }
+ },
+ {
+  "id": "japan-097",
+  "takenAt": "2026-01-05T05:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6774,
+   "longitude": 139.6495
+  }
+ },
+ {
+  "id": "japan-098",
+  "takenAt": "2026-01-05T09:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6758,
+   "longitude": 139.6515
+  }
+ },
+ {
+  "id": "japan-099",
+  "takenAt": "2026-01-05T13:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 35.6742,
+   "longitude": 139.6483
+  }
+ },
+ {
+  "id": "everyday-009-000",
+  "takenAt": "2026-01-08T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-010-000",
+  "takenAt": "2026-01-10T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-011-000",
+  "takenAt": "2026-01-12T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-012-000",
+  "takenAt": "2026-01-14T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-013-000",
+  "takenAt": "2026-01-16T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-014-000",
+  "takenAt": "2026-01-18T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-015-000",
+  "takenAt": "2026-01-20T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-016-000",
+  "takenAt": "2026-01-22T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-017-000",
+  "takenAt": "2026-01-24T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-018-000",
+  "takenAt": "2026-01-26T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-019-000",
+  "takenAt": "2026-01-28T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-020-000",
+  "takenAt": "2026-01-30T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-021-000",
+  "takenAt": "2026-02-01T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-022-000",
+  "takenAt": "2026-02-03T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-023-000",
+  "takenAt": "2026-02-05T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-024-000",
+  "takenAt": "2026-02-07T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-025-000",
+  "takenAt": "2026-02-09T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-026-000",
+  "takenAt": "2026-02-11T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-027-000",
+  "takenAt": "2026-02-13T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-028-000",
+  "takenAt": "2026-02-15T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "tet-000",
+  "takenAt": "2026-02-17T01:00:00Z",
+  "labels": [
+   {
+    "identifier": "lantern",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "tet-001",
+  "takenAt": "2026-02-17T01:06:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.868,
+   "longitude": 151.2089
+  }
+ },
+ {
+  "id": "tet-002",
+  "takenAt": "2026-02-17T01:12:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8696,
+   "longitude": 151.2109
+  }
+ },
+ {
+  "id": "tet-003",
+  "takenAt": "2026-02-17T01:18:00Z",
+  "labels": [
+   {
+    "identifier": "lantern",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8668,
+   "longitude": 151.2077
+  }
+ },
+ {
+  "id": "tet-004",
+  "takenAt": "2026-02-17T01:24:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8684,
+   "longitude": 151.2097
+  }
+ },
+ {
+  "id": "tet-005",
+  "takenAt": "2026-02-17T01:30:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.87,
+   "longitude": 151.2117
+  }
+ },
+ {
+  "id": "tet-006",
+  "takenAt": "2026-02-17T01:36:00Z",
+  "labels": [
+   {
+    "identifier": "lantern",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8672,
+   "longitude": 151.2085
+  }
+ },
+ {
+  "id": "tet-007",
+  "takenAt": "2026-02-17T01:42:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8688,
+   "longitude": 151.2105
+  }
+ },
+ {
+  "id": "tet-008",
+  "takenAt": "2026-02-17T01:48:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8704,
+   "longitude": 151.2073
+  }
+ },
+ {
+  "id": "tet-009",
+  "takenAt": "2026-02-17T01:54:00Z",
+  "labels": [
+   {
+    "identifier": "lantern",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8676,
+   "longitude": 151.2093
+  }
+ },
+ {
+  "id": "tet-010",
+  "takenAt": "2026-02-17T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8692,
+   "longitude": 151.2113
+  }
+ },
+ {
+  "id": "tet-011",
+  "takenAt": "2026-02-17T02:06:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2081
+  }
+ },
+ {
+  "id": "tet-012",
+  "takenAt": "2026-02-17T02:12:00Z",
+  "labels": [
+   {
+    "identifier": "lantern",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.868,
+   "longitude": 151.2101
+  }
+ },
+ {
+  "id": "tet-013",
+  "takenAt": "2026-02-17T02:18:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8696,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "tet-014",
+  "takenAt": "2026-02-17T02:24:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8668,
+   "longitude": 151.2089
+  }
+ },
+ {
+  "id": "tet-015",
+  "takenAt": "2026-02-17T02:30:00Z",
+  "labels": [
+   {
+    "identifier": "lantern",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8684,
+   "longitude": 151.2109
+  }
+ },
+ {
+  "id": "tet-016",
+  "takenAt": "2026-02-17T02:36:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.87,
+   "longitude": 151.2077
+  }
+ },
+ {
+  "id": "tet-017",
+  "takenAt": "2026-02-17T02:42:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8672,
+   "longitude": 151.2097
+  }
+ },
+ {
+  "id": "tet-018",
+  "takenAt": "2026-02-17T02:48:00Z",
+  "labels": [
+   {
+    "identifier": "lantern",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8688,
+   "longitude": 151.2117
+  }
+ },
+ {
+  "id": "tet-019",
+  "takenAt": "2026-02-17T02:54:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8704,
+   "longitude": 151.2085
+  }
+ },
+ {
+  "id": "tet-020",
+  "takenAt": "2026-02-17T03:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8676,
+   "longitude": 151.2105
+  }
+ },
+ {
+  "id": "tet-021",
+  "takenAt": "2026-02-17T03:06:00Z",
+  "labels": [
+   {
+    "identifier": "lantern",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8692,
+   "longitude": 151.2073
+  }
+ },
+ {
+  "id": "tet-022",
+  "takenAt": "2026-02-17T03:12:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2093
+  }
+ },
+ {
+  "id": "tet-023",
+  "takenAt": "2026-02-17T03:18:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.868,
+   "longitude": 151.2113
+  }
+ },
+ {
+  "id": "everyday-029-000",
+  "takenAt": "2026-02-19T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-030-000",
+  "takenAt": "2026-02-21T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-031-000",
+  "takenAt": "2026-02-23T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-032-000",
+  "takenAt": "2026-02-25T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-033-000",
+  "takenAt": "2026-02-27T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-034-000",
+  "takenAt": "2026-03-01T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-035-000",
+  "takenAt": "2026-03-03T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-036-000",
+  "takenAt": "2026-03-05T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "beach-000",
+  "takenAt": "2026-03-07T02:00:00Z",
+  "labels": [
+   {
+    "identifier": "beach",
+    "confidence": 0.9
+   },
+   {
+    "identifier": "ocean",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8928,
+   "longitude": 151.2719
+  }
+ },
+ {
+  "id": "screenshot-000",
+  "takenAt": "2026-03-07T02:03:00Z",
+  "labels": [],
+  "kind": "screenshot",
+  "isFavorite": false
+ },
+ {
+  "id": "beach-001",
+  "takenAt": "2026-03-07T02:07:00Z",
+  "labels": [
+   {
+    "identifier": "beach",
+    "confidence": 0.9
+   },
+   {
+    "identifier": "ocean",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.89,
+   "longitude": 151.2739
+  }
+ },
+ {
+  "id": "screenshot-001",
+  "takenAt": "2026-03-07T02:12:00Z",
+  "labels": [],
+  "kind": "screenshot",
+  "isFavorite": false
+ },
+ {
+  "id": "beach-002",
+  "takenAt": "2026-03-07T02:14:00Z",
+  "labels": [
+   {
+    "identifier": "beach",
+    "confidence": 0.9
+   },
+   {
+    "identifier": "ocean",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8916,
+   "longitude": 151.2759
+  }
+ },
+ {
+  "id": "beach-003",
+  "takenAt": "2026-03-07T02:21:00Z",
+  "labels": [
+   {
+    "identifier": "beach",
+    "confidence": 0.9
+   },
+   {
+    "identifier": "ocean",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8888,
+   "longitude": 151.2727
+  }
+ },
+ {
+  "id": "screenshot-002",
+  "takenAt": "2026-03-07T02:21:00Z",
+  "labels": [],
+  "kind": "screenshot",
+  "isFavorite": false
+ },
+ {
+  "id": "beach-004",
+  "takenAt": "2026-03-07T02:28:00Z",
+  "labels": [
+   {
+    "identifier": "beach",
+    "confidence": 0.9
+   },
+   {
+    "identifier": "ocean",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8904,
+   "longitude": 151.2747
+  }
+ },
+ {
+  "id": "screenshot-003",
+  "takenAt": "2026-03-07T02:30:00Z",
+  "labels": [],
+  "kind": "screenshot",
+  "isFavorite": false
+ },
+ {
+  "id": "beach-005",
+  "takenAt": "2026-03-07T02:35:00Z",
+  "labels": [
+   {
+    "identifier": "beach",
+    "confidence": 0.9
+   },
+   {
+    "identifier": "ocean",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.892,
+   "longitude": 151.2767
+  }
+ },
+ {
+  "id": "screenshot-004",
+  "takenAt": "2026-03-07T02:39:00Z",
+  "labels": [],
+  "kind": "screenshot",
+  "isFavorite": false
+ },
+ {
+  "id": "beach-006",
+  "takenAt": "2026-03-07T02:42:00Z",
+  "labels": [
+   {
+    "identifier": "beach",
+    "confidence": 0.9
+   },
+   {
+    "identifier": "ocean",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8892,
+   "longitude": 151.2735
+  }
+ },
+ {
+  "id": "screenshot-005",
+  "takenAt": "2026-03-07T02:48:00Z",
+  "labels": [],
+  "kind": "screenshot",
+  "isFavorite": false
+ },
+ {
+  "id": "beach-007",
+  "takenAt": "2026-03-07T02:49:00Z",
+  "labels": [
+   {
+    "identifier": "beach",
+    "confidence": 0.9
+   },
+   {
+    "identifier": "ocean",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8908,
+   "longitude": 151.2755
+  }
+ },
+ {
+  "id": "beach-008",
+  "takenAt": "2026-03-07T02:56:00Z",
+  "labels": [
+   {
+    "identifier": "beach",
+    "confidence": 0.9
+   },
+   {
+    "identifier": "ocean",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8924,
+   "longitude": 151.2723
+  }
+ },
+ {
+  "id": "screenshot-006",
+  "takenAt": "2026-03-07T02:57:00Z",
+  "labels": [],
+  "kind": "screenshot",
+  "isFavorite": false
+ },
+ {
+  "id": "beach-009",
+  "takenAt": "2026-03-07T03:03:00Z",
+  "labels": [
+   {
+    "identifier": "beach",
+    "confidence": 0.9
+   },
+   {
+    "identifier": "ocean",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8896,
+   "longitude": 151.2743
+  }
+ },
+ {
+  "id": "screenshot-007",
+  "takenAt": "2026-03-07T03:06:00Z",
+  "labels": [],
+  "kind": "screenshot",
+  "isFavorite": false
+ },
+ {
+  "id": "beach-010",
+  "takenAt": "2026-03-07T03:10:00Z",
+  "labels": [
+   {
+    "identifier": "beach",
+    "confidence": 0.9
+   },
+   {
+    "identifier": "ocean",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8912,
+   "longitude": 151.2763
+  }
+ },
+ {
+  "id": "screenshot-008",
+  "takenAt": "2026-03-07T03:15:00Z",
+  "labels": [],
+  "kind": "screenshot",
+  "isFavorite": false
+ },
+ {
+  "id": "beach-011",
+  "takenAt": "2026-03-07T03:17:00Z",
+  "labels": [
+   {
+    "identifier": "beach",
+    "confidence": 0.9
+   },
+   {
+    "identifier": "ocean",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8928,
+   "longitude": 151.2731
+  }
+ },
+ {
+  "id": "beach-012",
+  "takenAt": "2026-03-07T03:24:00Z",
+  "labels": [
+   {
+    "identifier": "beach",
+    "confidence": 0.9
+   },
+   {
+    "identifier": "ocean",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.89,
+   "longitude": 151.2751
+  }
+ },
+ {
+  "id": "screenshot-009",
+  "takenAt": "2026-03-07T03:24:00Z",
+  "labels": [],
+  "kind": "screenshot",
+  "isFavorite": false
+ },
+ {
+  "id": "beach-013",
+  "takenAt": "2026-03-07T03:31:00Z",
+  "labels": [
+   {
+    "identifier": "beach",
+    "confidence": 0.9
+   },
+   {
+    "identifier": "ocean",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8916,
+   "longitude": 151.2719
+  }
+ },
+ {
+  "id": "screenshot-010",
+  "takenAt": "2026-03-07T03:33:00Z",
+  "labels": [],
+  "kind": "screenshot",
+  "isFavorite": false
+ },
+ {
+  "id": "beach-014",
+  "takenAt": "2026-03-07T03:38:00Z",
+  "labels": [
+   {
+    "identifier": "beach",
+    "confidence": 0.9
+   },
+   {
+    "identifier": "ocean",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8888,
+   "longitude": 151.2739
+  }
+ },
+ {
+  "id": "screenshot-011",
+  "takenAt": "2026-03-07T03:42:00Z",
+  "labels": [],
+  "kind": "screenshot",
+  "isFavorite": false
+ },
+ {
+  "id": "beach-015",
+  "takenAt": "2026-03-07T03:45:00Z",
+  "labels": [
+   {
+    "identifier": "beach",
+    "confidence": 0.9
+   },
+   {
+    "identifier": "ocean",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8904,
+   "longitude": 151.2759
+  }
+ },
+ {
+  "id": "beach-016",
+  "takenAt": "2026-03-07T03:52:00Z",
+  "labels": [
+   {
+    "identifier": "beach",
+    "confidence": 0.9
+   },
+   {
+    "identifier": "ocean",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.892,
+   "longitude": 151.2727
+  }
+ },
+ {
+  "id": "beach-017",
+  "takenAt": "2026-03-07T03:59:00Z",
+  "labels": [
+   {
+    "identifier": "beach",
+    "confidence": 0.9
+   },
+   {
+    "identifier": "ocean",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8892,
+   "longitude": 151.2747
+  }
+ },
+ {
+  "id": "beach-018",
+  "takenAt": "2026-03-07T04:06:00Z",
+  "labels": [
+   {
+    "identifier": "beach",
+    "confidence": 0.9
+   },
+   {
+    "identifier": "ocean",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8908,
+   "longitude": 151.2767
+  }
+ },
+ {
+  "id": "beach-019",
+  "takenAt": "2026-03-07T04:13:00Z",
+  "labels": [
+   {
+    "identifier": "beach",
+    "confidence": 0.9
+   },
+   {
+    "identifier": "ocean",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8924,
+   "longitude": 151.2735
+  }
+ },
+ {
+  "id": "beach-020",
+  "takenAt": "2026-03-07T04:20:00Z",
+  "labels": [
+   {
+    "identifier": "beach",
+    "confidence": 0.9
+   },
+   {
+    "identifier": "ocean",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8896,
+   "longitude": 151.2755
+  }
+ },
+ {
+  "id": "beach-021",
+  "takenAt": "2026-03-07T04:27:00Z",
+  "labels": [
+   {
+    "identifier": "beach",
+    "confidence": 0.9
+   },
+   {
+    "identifier": "ocean",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8912,
+   "longitude": 151.2723
+  }
+ },
+ {
+  "id": "everyday-037-000",
+  "takenAt": "2026-03-09T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-038-000",
+  "takenAt": "2026-03-11T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-039-000",
+  "takenAt": "2026-03-13T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-040-000",
+  "takenAt": "2026-03-15T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-041-000",
+  "takenAt": "2026-03-17T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-042-000",
+  "takenAt": "2026-03-19T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-043-000",
+  "takenAt": "2026-03-21T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-044-000",
+  "takenAt": "2026-03-23T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-045-000",
+  "takenAt": "2026-03-25T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-046-000",
+  "takenAt": "2026-03-27T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-047-000",
+  "takenAt": "2026-03-29T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-048-000",
+  "takenAt": "2026-03-31T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-049-000",
+  "takenAt": "2026-04-02T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-050-000",
+  "takenAt": "2026-04-04T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-051-000",
+  "takenAt": "2026-04-06T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-052-000",
+  "takenAt": "2026-04-08T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-053-000",
+  "takenAt": "2026-04-10T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-054-000",
+  "takenAt": "2026-04-12T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-055-000",
+  "takenAt": "2026-04-14T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-056-000",
+  "takenAt": "2026-04-16T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-057-000",
+  "takenAt": "2026-04-18T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-058-000",
+  "takenAt": "2026-04-20T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-059-000",
+  "takenAt": "2026-04-22T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-060-000",
+  "takenAt": "2026-04-24T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-061-000",
+  "takenAt": "2026-04-26T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-062-000",
+  "takenAt": "2026-04-28T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-063-000",
+  "takenAt": "2026-04-30T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "melbourne-a-000",
+  "takenAt": "2026-05-02T00:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.8156,
+   "longitude": 144.9607
+  }
+ },
+ {
+  "id": "melbourne-a-001",
+  "takenAt": "2026-05-02T03:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.8128,
+   "longitude": 144.9627
+  }
+ },
+ {
+  "id": "melbourne-a-002",
+  "takenAt": "2026-05-02T06:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.8144,
+   "longitude": 144.9647
+  }
+ },
+ {
+  "id": "melbourne-a-003",
+  "takenAt": "2026-05-02T09:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.8116,
+   "longitude": 144.9615
+  }
+ },
+ {
+  "id": "melbourne-a-004",
+  "takenAt": "2026-05-02T12:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.8132,
+   "longitude": 144.9635
+  }
+ },
+ {
+  "id": "melbourne-a-005",
+  "takenAt": "2026-05-02T15:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.8148,
+   "longitude": 144.9655
+  }
+ },
+ {
+  "id": "melbourne-a-006",
+  "takenAt": "2026-05-02T18:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.812,
+   "longitude": 144.9623
+  }
+ },
+ {
+  "id": "melbourne-a-007",
+  "takenAt": "2026-05-02T21:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.8136,
+   "longitude": 144.9643
+  }
+ },
+ {
+  "id": "melbourne-a-008",
+  "takenAt": "2026-05-03T00:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.8152,
+   "longitude": 144.9611
+  }
+ },
+ {
+  "id": "melbourne-a-009",
+  "takenAt": "2026-05-03T03:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.8124,
+   "longitude": 144.9631
+  }
+ },
+ {
+  "id": "melbourne-a-010",
+  "takenAt": "2026-05-03T06:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.814,
+   "longitude": 144.9651
+  }
+ },
+ {
+  "id": "melbourne-a-011",
+  "takenAt": "2026-05-03T09:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.8156,
+   "longitude": 144.9619
+  }
+ },
+ {
+  "id": "melbourne-a-012",
+  "takenAt": "2026-05-03T12:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.8128,
+   "longitude": 144.9639
+  }
+ },
+ {
+  "id": "melbourne-a-013",
+  "takenAt": "2026-05-03T15:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.8144,
+   "longitude": 144.9607
+  }
+ },
+ {
+  "id": "melbourne-a-014",
+  "takenAt": "2026-05-03T18:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.8116,
+   "longitude": 144.9627
+  }
+ },
+ {
+  "id": "melbourne-a-015",
+  "takenAt": "2026-05-03T21:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.8132,
+   "longitude": 144.9647
+  }
+ },
+ {
+  "id": "melbourne-a-016",
+  "takenAt": "2026-05-04T00:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.8148,
+   "longitude": 144.9615
+  }
+ },
+ {
+  "id": "melbourne-a-017",
+  "takenAt": "2026-05-04T03:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.812,
+   "longitude": 144.9635
+  }
+ },
+ {
+  "id": "melbourne-a-018",
+  "takenAt": "2026-05-04T06:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.8136,
+   "longitude": 144.9655
+  }
+ },
+ {
+  "id": "melbourne-a-019",
+  "takenAt": "2026-05-04T09:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.8152,
+   "longitude": 144.9623
+  }
+ },
+ {
+  "id": "everyday-064-000",
+  "takenAt": "2026-05-06T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-065-000",
+  "takenAt": "2026-05-08T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-066-000",
+  "takenAt": "2026-05-10T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-067-000",
+  "takenAt": "2026-05-12T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-068-000",
+  "takenAt": "2026-05-14T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-069-000",
+  "takenAt": "2026-05-16T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-070-000",
+  "takenAt": "2026-05-18T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "melbourne-b-000",
+  "takenAt": "2026-05-20T00:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.8156,
+   "longitude": 144.9607
+  }
+ },
+ {
+  "id": "melbourne-b-001",
+  "takenAt": "2026-05-20T03:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.8128,
+   "longitude": 144.9627
+  }
+ },
+ {
+  "id": "melbourne-b-002",
+  "takenAt": "2026-05-20T06:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.8144,
+   "longitude": 144.9647
+  }
+ },
+ {
+  "id": "melbourne-b-003",
+  "takenAt": "2026-05-20T09:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.8116,
+   "longitude": 144.9615
+  }
+ },
+ {
+  "id": "melbourne-b-004",
+  "takenAt": "2026-05-20T12:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.8132,
+   "longitude": 144.9635
+  }
+ },
+ {
+  "id": "melbourne-b-005",
+  "takenAt": "2026-05-20T15:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.8148,
+   "longitude": 144.9655
+  }
+ },
+ {
+  "id": "melbourne-b-006",
+  "takenAt": "2026-05-20T18:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.812,
+   "longitude": 144.9623
+  }
+ },
+ {
+  "id": "melbourne-b-007",
+  "takenAt": "2026-05-20T21:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.8136,
+   "longitude": 144.9643
+  }
+ },
+ {
+  "id": "melbourne-b-008",
+  "takenAt": "2026-05-21T00:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.8152,
+   "longitude": 144.9611
+  }
+ },
+ {
+  "id": "melbourne-b-009",
+  "takenAt": "2026-05-21T03:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.8124,
+   "longitude": 144.9631
+  }
+ },
+ {
+  "id": "melbourne-b-010",
+  "takenAt": "2026-05-21T06:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.814,
+   "longitude": 144.9651
+  }
+ },
+ {
+  "id": "melbourne-b-011",
+  "takenAt": "2026-05-21T09:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.8156,
+   "longitude": 144.9619
+  }
+ },
+ {
+  "id": "melbourne-b-012",
+  "takenAt": "2026-05-21T12:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.8128,
+   "longitude": 144.9639
+  }
+ },
+ {
+  "id": "melbourne-b-013",
+  "takenAt": "2026-05-21T15:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.8144,
+   "longitude": 144.9607
+  }
+ },
+ {
+  "id": "melbourne-b-014",
+  "takenAt": "2026-05-21T18:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.8116,
+   "longitude": 144.9627
+  }
+ },
+ {
+  "id": "melbourne-b-015",
+  "takenAt": "2026-05-21T21:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.8132,
+   "longitude": 144.9647
+  }
+ },
+ {
+  "id": "melbourne-b-016",
+  "takenAt": "2026-05-22T00:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.8148,
+   "longitude": 144.9615
+  }
+ },
+ {
+  "id": "melbourne-b-017",
+  "takenAt": "2026-05-22T03:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.812,
+   "longitude": 144.9635
+  }
+ },
+ {
+  "id": "melbourne-b-018",
+  "takenAt": "2026-05-22T06:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.8136,
+   "longitude": 144.9655
+  }
+ },
+ {
+  "id": "melbourne-b-019",
+  "takenAt": "2026-05-22T09:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -37.8152,
+   "longitude": 144.9623
+  }
+ },
+ {
+  "id": "everyday-071-000",
+  "takenAt": "2026-05-24T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-072-000",
+  "takenAt": "2026-05-26T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-073-000",
+  "takenAt": "2026-05-28T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-074-000",
+  "takenAt": "2026-05-30T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-075-000",
+  "takenAt": "2026-06-01T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-076-000",
+  "takenAt": "2026-06-03T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-077-000",
+  "takenAt": "2026-06-05T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-078-000",
+  "takenAt": "2026-06-07T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "lunch-000",
+  "takenAt": "2026-06-10T02:00:00Z",
+  "labels": [
+   {
+    "identifier": "food",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "lunch-001",
+  "takenAt": "2026-06-10T03:40:00Z",
+  "labels": [
+   {
+    "identifier": "food",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.868,
+   "longitude": 151.2089
+  }
+ },
+ {
+  "id": "lunch-002",
+  "takenAt": "2026-06-10T05:20:00Z",
+  "labels": [
+   {
+    "identifier": "food",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8696,
+   "longitude": 151.2109
+  }
+ },
+ {
+  "id": "lunch-003",
+  "takenAt": "2026-06-10T07:00:00Z",
+  "labels": [
+   {
+    "identifier": "food",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8668,
+   "longitude": 151.2077
+  }
+ },
+ {
+  "id": "lunch-004",
+  "takenAt": "2026-06-10T08:40:00Z",
+  "labels": [
+   {
+    "identifier": "food",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8684,
+   "longitude": 151.2097
+  }
+ },
+ {
+  "id": "lunch-005",
+  "takenAt": "2026-06-10T10:20:00Z",
+  "labels": [
+   {
+    "identifier": "food",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.87,
+   "longitude": 151.2117
+  }
+ },
+ {
+  "id": "everyday-079-000",
+  "takenAt": "2026-06-13T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-080-000",
+  "takenAt": "2026-06-15T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-081-000",
+  "takenAt": "2026-06-17T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-082-000",
+  "takenAt": "2026-06-19T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-083-000",
+  "takenAt": "2026-06-21T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-084-000",
+  "takenAt": "2026-06-23T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-085-000",
+  "takenAt": "2026-06-25T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-086-000",
+  "takenAt": "2026-06-27T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-087-000",
+  "takenAt": "2026-06-29T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-088-000",
+  "takenAt": "2026-07-01T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-089-000",
+  "takenAt": "2026-07-03T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-090-000",
+  "takenAt": "2026-07-05T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-091-000",
+  "takenAt": "2026-07-07T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-092-000",
+  "takenAt": "2026-07-09T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-093-000",
+  "takenAt": "2026-07-11T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-094-000",
+  "takenAt": "2026-07-13T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-095-000",
+  "takenAt": "2026-07-15T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-096-000",
+  "takenAt": "2026-07-17T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-097-000",
+  "takenAt": "2026-07-19T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-098-000",
+  "takenAt": "2026-07-21T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-099-000",
+  "takenAt": "2026-07-23T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-100-000",
+  "takenAt": "2026-07-25T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-101-000",
+  "takenAt": "2026-07-27T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-102-000",
+  "takenAt": "2026-07-29T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-103-000",
+  "takenAt": "2026-07-31T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-104-000",
+  "takenAt": "2026-08-02T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-105-000",
+  "takenAt": "2026-08-04T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-106-000",
+  "takenAt": "2026-08-06T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-107-000",
+  "takenAt": "2026-08-08T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-108-000",
+  "takenAt": "2026-08-10T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-109-000",
+  "takenAt": "2026-08-12T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-110-000",
+  "takenAt": "2026-08-14T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-111-000",
+  "takenAt": "2026-08-16T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-112-000",
+  "takenAt": "2026-08-18T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-113-000",
+  "takenAt": "2026-08-20T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-114-000",
+  "takenAt": "2026-08-22T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-115-000",
+  "takenAt": "2026-08-24T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-116-000",
+  "takenAt": "2026-08-26T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-117-000",
+  "takenAt": "2026-08-28T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-118-000",
+  "takenAt": "2026-08-30T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-119-000",
+  "takenAt": "2026-09-01T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-120-000",
+  "takenAt": "2026-09-03T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-121-000",
+  "takenAt": "2026-09-05T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-122-000",
+  "takenAt": "2026-09-07T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-123-000",
+  "takenAt": "2026-09-09T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-124-000",
+  "takenAt": "2026-09-11T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-125-000",
+  "takenAt": "2026-09-13T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-126-000",
+  "takenAt": "2026-09-15T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-127-000",
+  "takenAt": "2026-09-17T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-128-000",
+  "takenAt": "2026-09-19T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-129-000",
+  "takenAt": "2026-09-21T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-130-000",
+  "takenAt": "2026-09-23T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-131-000",
+  "takenAt": "2026-09-25T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-132-000",
+  "takenAt": "2026-09-27T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-133-000",
+  "takenAt": "2026-09-29T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "beijing-000",
+  "takenAt": "2026-10-01T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": true,
+  "location": {
+   "latitude": 39.9022,
+   "longitude": 116.405
+  }
+ },
+ {
+  "id": "beijing-001",
+  "takenAt": "2026-10-01T03:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.905,
+   "longitude": 116.407
+  }
+ },
+ {
+  "id": "beijing-002",
+  "takenAt": "2026-10-01T04:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9034,
+   "longitude": 116.409
+  }
+ },
+ {
+  "id": "beijing-003",
+  "takenAt": "2026-10-01T05:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9062,
+   "longitude": 116.4058
+  }
+ },
+ {
+  "id": "beijing-004",
+  "takenAt": "2026-10-01T06:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9046,
+   "longitude": 116.4078
+  }
+ },
+ {
+  "id": "beijing-005",
+  "takenAt": "2026-10-01T07:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.903,
+   "longitude": 116.4098
+  }
+ },
+ {
+  "id": "beijing-006",
+  "takenAt": "2026-10-01T08:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9058,
+   "longitude": 116.4066
+  }
+ },
+ {
+  "id": "beijing-007",
+  "takenAt": "2026-10-01T09:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9042,
+   "longitude": 116.4086
+  }
+ },
+ {
+  "id": "beijing-008",
+  "takenAt": "2026-10-01T10:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9026,
+   "longitude": 116.4054
+  }
+ },
+ {
+  "id": "beijing-009",
+  "takenAt": "2026-10-01T11:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9054,
+   "longitude": 116.4074
+  }
+ },
+ {
+  "id": "beijing-010",
+  "takenAt": "2026-10-01T12:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9038,
+   "longitude": 116.4094
+  }
+ },
+ {
+  "id": "beijing-011",
+  "takenAt": "2026-10-01T13:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9022,
+   "longitude": 116.4062
+  }
+ },
+ {
+  "id": "beijing-012",
+  "takenAt": "2026-10-01T14:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": true,
+  "location": {
+   "latitude": 39.905,
+   "longitude": 116.4082
+  }
+ },
+ {
+  "id": "beijing-013",
+  "takenAt": "2026-10-01T15:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9034,
+   "longitude": 116.405
+  }
+ },
+ {
+  "id": "beijing-014",
+  "takenAt": "2026-10-01T16:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9062,
+   "longitude": 116.407
+  }
+ },
+ {
+  "id": "beijing-015",
+  "takenAt": "2026-10-01T17:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9046,
+   "longitude": 116.409
+  }
+ },
+ {
+  "id": "beijing-016",
+  "takenAt": "2026-10-01T18:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.903,
+   "longitude": 116.4058
+  }
+ },
+ {
+  "id": "beijing-017",
+  "takenAt": "2026-10-01T19:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9058,
+   "longitude": 116.4078
+  }
+ },
+ {
+  "id": "beijing-018",
+  "takenAt": "2026-10-01T20:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9042,
+   "longitude": 116.4098
+  }
+ },
+ {
+  "id": "beijing-019",
+  "takenAt": "2026-10-01T21:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9026,
+   "longitude": 116.4066
+  }
+ },
+ {
+  "id": "beijing-020",
+  "takenAt": "2026-10-01T22:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9054,
+   "longitude": 116.4086
+  }
+ },
+ {
+  "id": "beijing-021",
+  "takenAt": "2026-10-01T23:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9038,
+   "longitude": 116.4054
+  }
+ },
+ {
+  "id": "beijing-022",
+  "takenAt": "2026-10-02T00:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9022,
+   "longitude": 116.4074
+  }
+ },
+ {
+  "id": "beijing-023",
+  "takenAt": "2026-10-02T01:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.905,
+   "longitude": 116.4094
+  }
+ },
+ {
+  "id": "beijing-024",
+  "takenAt": "2026-10-02T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": true,
+  "location": {
+   "latitude": 39.9034,
+   "longitude": 116.4062
+  }
+ },
+ {
+  "id": "beijing-025",
+  "takenAt": "2026-10-02T03:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9062,
+   "longitude": 116.4082
+  }
+ },
+ {
+  "id": "beijing-026",
+  "takenAt": "2026-10-02T04:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9046,
+   "longitude": 116.405
+  }
+ },
+ {
+  "id": "beijing-027",
+  "takenAt": "2026-10-02T05:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.903,
+   "longitude": 116.407
+  }
+ },
+ {
+  "id": "beijing-028",
+  "takenAt": "2026-10-02T06:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9058,
+   "longitude": 116.409
+  }
+ },
+ {
+  "id": "beijing-029",
+  "takenAt": "2026-10-02T07:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9042,
+   "longitude": 116.4058
+  }
+ },
+ {
+  "id": "beijing-030",
+  "takenAt": "2026-10-02T08:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9026,
+   "longitude": 116.4078
+  }
+ },
+ {
+  "id": "beijing-031",
+  "takenAt": "2026-10-02T09:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9054,
+   "longitude": 116.4098
+  }
+ },
+ {
+  "id": "beijing-032",
+  "takenAt": "2026-10-02T10:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9038,
+   "longitude": 116.4066
+  }
+ },
+ {
+  "id": "beijing-033",
+  "takenAt": "2026-10-02T11:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9022,
+   "longitude": 116.4086
+  }
+ },
+ {
+  "id": "beijing-034",
+  "takenAt": "2026-10-02T12:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.905,
+   "longitude": 116.4054
+  }
+ },
+ {
+  "id": "beijing-035",
+  "takenAt": "2026-10-02T13:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9034,
+   "longitude": 116.4074
+  }
+ },
+ {
+  "id": "beijing-036",
+  "takenAt": "2026-10-02T14:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": true,
+  "location": {
+   "latitude": 39.9062,
+   "longitude": 116.4094
+  }
+ },
+ {
+  "id": "beijing-037",
+  "takenAt": "2026-10-02T15:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9046,
+   "longitude": 116.4062
+  }
+ },
+ {
+  "id": "beijing-038",
+  "takenAt": "2026-10-02T16:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.903,
+   "longitude": 116.4082
+  }
+ },
+ {
+  "id": "beijing-039",
+  "takenAt": "2026-10-02T17:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9058,
+   "longitude": 116.405
+  }
+ },
+ {
+  "id": "beijing-040",
+  "takenAt": "2026-10-02T18:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9042,
+   "longitude": 116.407
+  }
+ },
+ {
+  "id": "beijing-041",
+  "takenAt": "2026-10-02T19:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9026,
+   "longitude": 116.409
+  }
+ },
+ {
+  "id": "beijing-042",
+  "takenAt": "2026-10-02T20:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9054,
+   "longitude": 116.4058
+  }
+ },
+ {
+  "id": "beijing-043",
+  "takenAt": "2026-10-02T21:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9038,
+   "longitude": 116.4078
+  }
+ },
+ {
+  "id": "beijing-044",
+  "takenAt": "2026-10-02T22:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9022,
+   "longitude": 116.4098
+  }
+ },
+ {
+  "id": "beijing-045",
+  "takenAt": "2026-10-02T23:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.905,
+   "longitude": 116.4066
+  }
+ },
+ {
+  "id": "beijing-046",
+  "takenAt": "2026-10-03T00:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9034,
+   "longitude": 116.4086
+  }
+ },
+ {
+  "id": "beijing-047",
+  "takenAt": "2026-10-03T01:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9062,
+   "longitude": 116.4054
+  }
+ },
+ {
+  "id": "beijing-048",
+  "takenAt": "2026-10-03T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": true,
+  "location": {
+   "latitude": 39.9046,
+   "longitude": 116.4074
+  }
+ },
+ {
+  "id": "beijing-049",
+  "takenAt": "2026-10-03T03:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.903,
+   "longitude": 116.4094
+  }
+ },
+ {
+  "id": "beijing-050",
+  "takenAt": "2026-10-03T04:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9058,
+   "longitude": 116.4062
+  }
+ },
+ {
+  "id": "beijing-051",
+  "takenAt": "2026-10-03T05:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9042,
+   "longitude": 116.4082
+  }
+ },
+ {
+  "id": "china-chat-000",
+  "takenAt": "2026-10-03T05:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "china-chat-001",
+  "takenAt": "2026-10-03T05:30:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "beijing-052",
+  "takenAt": "2026-10-03T06:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9026,
+   "longitude": 116.405
+  }
+ },
+ {
+  "id": "china-chat-002",
+  "takenAt": "2026-10-03T06:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "china-chat-003",
+  "takenAt": "2026-10-03T06:30:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "beijing-053",
+  "takenAt": "2026-10-03T07:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9054,
+   "longitude": 116.407
+  }
+ },
+ {
+  "id": "china-chat-004",
+  "takenAt": "2026-10-03T07:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "china-chat-005",
+  "takenAt": "2026-10-03T07:30:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "beijing-054",
+  "takenAt": "2026-10-03T08:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9038,
+   "longitude": 116.409
+  }
+ },
+ {
+  "id": "china-chat-006",
+  "takenAt": "2026-10-03T08:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "china-chat-007",
+  "takenAt": "2026-10-03T08:30:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "beijing-055",
+  "takenAt": "2026-10-03T09:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9022,
+   "longitude": 116.4058
+  }
+ },
+ {
+  "id": "china-chat-008",
+  "takenAt": "2026-10-03T09:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "china-chat-009",
+  "takenAt": "2026-10-03T09:30:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "beijing-056",
+  "takenAt": "2026-10-03T10:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.905,
+   "longitude": 116.4078
+  }
+ },
+ {
+  "id": "china-chat-010",
+  "takenAt": "2026-10-03T10:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "china-chat-011",
+  "takenAt": "2026-10-03T10:30:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "beijing-057",
+  "takenAt": "2026-10-03T11:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9034,
+   "longitude": 116.4098
+  }
+ },
+ {
+  "id": "china-chat-012",
+  "takenAt": "2026-10-03T11:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "china-chat-013",
+  "takenAt": "2026-10-03T11:30:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "beijing-058",
+  "takenAt": "2026-10-03T12:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9062,
+   "longitude": 116.4066
+  }
+ },
+ {
+  "id": "china-chat-014",
+  "takenAt": "2026-10-03T12:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "china-chat-015",
+  "takenAt": "2026-10-03T12:30:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "beijing-059",
+  "takenAt": "2026-10-03T13:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 39.9046,
+   "longitude": 116.4086
+  }
+ },
+ {
+  "id": "china-chat-016",
+  "takenAt": "2026-10-03T13:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "china-chat-017",
+  "takenAt": "2026-10-03T13:30:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "china-chat-018",
+  "takenAt": "2026-10-03T14:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "china-chat-019",
+  "takenAt": "2026-10-03T14:30:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "china-chat-020",
+  "takenAt": "2026-10-03T15:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "china-chat-021",
+  "takenAt": "2026-10-03T15:30:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "china-chat-022",
+  "takenAt": "2026-10-03T16:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "china-chat-023",
+  "takenAt": "2026-10-03T16:30:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "china-chat-024",
+  "takenAt": "2026-10-03T17:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "china-chat-025",
+  "takenAt": "2026-10-03T17:30:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "china-chat-026",
+  "takenAt": "2026-10-03T18:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "china-chat-027",
+  "takenAt": "2026-10-03T18:30:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "china-chat-028",
+  "takenAt": "2026-10-03T19:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "china-chat-029",
+  "takenAt": "2026-10-03T19:30:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "china-chat-030",
+  "takenAt": "2026-10-03T20:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "china-chat-031",
+  "takenAt": "2026-10-03T20:30:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "china-chat-032",
+  "takenAt": "2026-10-03T21:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "china-chat-033",
+  "takenAt": "2026-10-03T21:30:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "china-chat-034",
+  "takenAt": "2026-10-03T22:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "china-chat-035",
+  "takenAt": "2026-10-03T22:30:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "china-chat-036",
+  "takenAt": "2026-10-03T23:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "china-chat-037",
+  "takenAt": "2026-10-03T23:30:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "china-chat-038",
+  "takenAt": "2026-10-04T00:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "china-chat-039",
+  "takenAt": "2026-10-04T00:30:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false
+ },
+ {
+  "id": "xian-000",
+  "takenAt": "2026-10-04T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3396,
+   "longitude": 108.9374
+  }
+ },
+ {
+  "id": "xian-001",
+  "takenAt": "2026-10-04T03:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3424,
+   "longitude": 108.9394
+  }
+ },
+ {
+  "id": "xian-002",
+  "takenAt": "2026-10-04T04:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3408,
+   "longitude": 108.9414
+  }
+ },
+ {
+  "id": "xian-003",
+  "takenAt": "2026-10-04T05:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3436,
+   "longitude": 108.9382
+  }
+ },
+ {
+  "id": "xian-004",
+  "takenAt": "2026-10-04T06:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.342,
+   "longitude": 108.9402
+  }
+ },
+ {
+  "id": "xian-005",
+  "takenAt": "2026-10-04T07:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3404,
+   "longitude": 108.9422
+  }
+ },
+ {
+  "id": "xian-006",
+  "takenAt": "2026-10-04T08:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3432,
+   "longitude": 108.939
+  }
+ },
+ {
+  "id": "xian-007",
+  "takenAt": "2026-10-04T09:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3416,
+   "longitude": 108.941
+  }
+ },
+ {
+  "id": "xian-008",
+  "takenAt": "2026-10-04T10:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.34,
+   "longitude": 108.9378
+  }
+ },
+ {
+  "id": "xian-009",
+  "takenAt": "2026-10-04T11:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3428,
+   "longitude": 108.9398
+  }
+ },
+ {
+  "id": "xian-010",
+  "takenAt": "2026-10-04T12:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3412,
+   "longitude": 108.9418
+  }
+ },
+ {
+  "id": "xian-011",
+  "takenAt": "2026-10-04T13:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3396,
+   "longitude": 108.9386
+  }
+ },
+ {
+  "id": "xian-012",
+  "takenAt": "2026-10-04T14:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3424,
+   "longitude": 108.9406
+  }
+ },
+ {
+  "id": "xian-013",
+  "takenAt": "2026-10-04T15:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3408,
+   "longitude": 108.9374
+  }
+ },
+ {
+  "id": "xian-014",
+  "takenAt": "2026-10-04T16:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3436,
+   "longitude": 108.9394
+  }
+ },
+ {
+  "id": "xian-015",
+  "takenAt": "2026-10-04T17:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.342,
+   "longitude": 108.9414
+  }
+ },
+ {
+  "id": "xian-016",
+  "takenAt": "2026-10-04T18:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3404,
+   "longitude": 108.9382
+  }
+ },
+ {
+  "id": "xian-017",
+  "takenAt": "2026-10-04T19:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3432,
+   "longitude": 108.9402
+  }
+ },
+ {
+  "id": "xian-018",
+  "takenAt": "2026-10-04T20:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3416,
+   "longitude": 108.9422
+  }
+ },
+ {
+  "id": "xian-019",
+  "takenAt": "2026-10-04T21:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.34,
+   "longitude": 108.939
+  }
+ },
+ {
+  "id": "xian-020",
+  "takenAt": "2026-10-04T22:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3428,
+   "longitude": 108.941
+  }
+ },
+ {
+  "id": "xian-021",
+  "takenAt": "2026-10-04T23:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3412,
+   "longitude": 108.9378
+  }
+ },
+ {
+  "id": "xian-022",
+  "takenAt": "2026-10-05T00:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3396,
+   "longitude": 108.9398
+  }
+ },
+ {
+  "id": "xian-023",
+  "takenAt": "2026-10-05T01:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3424,
+   "longitude": 108.9418
+  }
+ },
+ {
+  "id": "xian-024",
+  "takenAt": "2026-10-05T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3408,
+   "longitude": 108.9386
+  }
+ },
+ {
+  "id": "xian-025",
+  "takenAt": "2026-10-05T03:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3436,
+   "longitude": 108.9406
+  }
+ },
+ {
+  "id": "xian-026",
+  "takenAt": "2026-10-05T04:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.342,
+   "longitude": 108.9374
+  }
+ },
+ {
+  "id": "xian-027",
+  "takenAt": "2026-10-05T05:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3404,
+   "longitude": 108.9394
+  }
+ },
+ {
+  "id": "xian-028",
+  "takenAt": "2026-10-05T06:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3432,
+   "longitude": 108.9414
+  }
+ },
+ {
+  "id": "xian-029",
+  "takenAt": "2026-10-05T07:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3416,
+   "longitude": 108.9382
+  }
+ },
+ {
+  "id": "xian-030",
+  "takenAt": "2026-10-05T08:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.34,
+   "longitude": 108.9402
+  }
+ },
+ {
+  "id": "xian-031",
+  "takenAt": "2026-10-05T09:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3428,
+   "longitude": 108.9422
+  }
+ },
+ {
+  "id": "xian-032",
+  "takenAt": "2026-10-05T10:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3412,
+   "longitude": 108.939
+  }
+ },
+ {
+  "id": "xian-033",
+  "takenAt": "2026-10-05T11:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3396,
+   "longitude": 108.941
+  }
+ },
+ {
+  "id": "xian-034",
+  "takenAt": "2026-10-05T12:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3424,
+   "longitude": 108.9378
+  }
+ },
+ {
+  "id": "xian-035",
+  "takenAt": "2026-10-05T13:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3408,
+   "longitude": 108.9398
+  }
+ },
+ {
+  "id": "xian-036",
+  "takenAt": "2026-10-05T14:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3436,
+   "longitude": 108.9418
+  }
+ },
+ {
+  "id": "xian-037",
+  "takenAt": "2026-10-05T15:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.342,
+   "longitude": 108.9386
+  }
+ },
+ {
+  "id": "xian-038",
+  "takenAt": "2026-10-05T16:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3404,
+   "longitude": 108.9406
+  }
+ },
+ {
+  "id": "xian-039",
+  "takenAt": "2026-10-05T17:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3432,
+   "longitude": 108.9374
+  }
+ },
+ {
+  "id": "xian-040",
+  "takenAt": "2026-10-05T18:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3416,
+   "longitude": 108.9394
+  }
+ },
+ {
+  "id": "xian-041",
+  "takenAt": "2026-10-05T19:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.34,
+   "longitude": 108.9414
+  }
+ },
+ {
+  "id": "xian-042",
+  "takenAt": "2026-10-05T20:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3428,
+   "longitude": 108.9382
+  }
+ },
+ {
+  "id": "xian-043",
+  "takenAt": "2026-10-05T21:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3412,
+   "longitude": 108.9402
+  }
+ },
+ {
+  "id": "xian-044",
+  "takenAt": "2026-10-05T22:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3396,
+   "longitude": 108.9422
+  }
+ },
+ {
+  "id": "xian-045",
+  "takenAt": "2026-10-05T23:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3424,
+   "longitude": 108.939
+  }
+ },
+ {
+  "id": "xian-046",
+  "takenAt": "2026-10-06T00:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3408,
+   "longitude": 108.941
+  }
+ },
+ {
+  "id": "xian-047",
+  "takenAt": "2026-10-06T01:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3436,
+   "longitude": 108.9378
+  }
+ },
+ {
+  "id": "xian-048",
+  "takenAt": "2026-10-06T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.342,
+   "longitude": 108.9398
+  }
+ },
+ {
+  "id": "xian-049",
+  "takenAt": "2026-10-06T03:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3404,
+   "longitude": 108.9418
+  }
+ },
+ {
+  "id": "xian-050",
+  "takenAt": "2026-10-06T04:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3432,
+   "longitude": 108.9386
+  }
+ },
+ {
+  "id": "xian-051",
+  "takenAt": "2026-10-06T05:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3416,
+   "longitude": 108.9406
+  }
+ },
+ {
+  "id": "xian-052",
+  "takenAt": "2026-10-06T06:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.34,
+   "longitude": 108.9374
+  }
+ },
+ {
+  "id": "xian-053",
+  "takenAt": "2026-10-06T07:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3428,
+   "longitude": 108.9394
+  }
+ },
+ {
+  "id": "xian-054",
+  "takenAt": "2026-10-06T08:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3412,
+   "longitude": 108.9414
+  }
+ },
+ {
+  "id": "xian-055",
+  "takenAt": "2026-10-06T09:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3396,
+   "longitude": 108.9382
+  }
+ },
+ {
+  "id": "xian-056",
+  "takenAt": "2026-10-06T10:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3424,
+   "longitude": 108.9402
+  }
+ },
+ {
+  "id": "xian-057",
+  "takenAt": "2026-10-06T11:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3408,
+   "longitude": 108.9422
+  }
+ },
+ {
+  "id": "xian-058",
+  "takenAt": "2026-10-06T12:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.3436,
+   "longitude": 108.939
+  }
+ },
+ {
+  "id": "xian-059",
+  "takenAt": "2026-10-06T13:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 34.342,
+   "longitude": 108.941
+  }
+ },
+ {
+  "id": "shanghai-000",
+  "takenAt": "2026-10-07T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2284,
+   "longitude": 121.4713
+  }
+ },
+ {
+  "id": "shanghai-001",
+  "takenAt": "2026-10-07T03:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2312,
+   "longitude": 121.4733
+  }
+ },
+ {
+  "id": "shanghai-002",
+  "takenAt": "2026-10-07T04:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2296,
+   "longitude": 121.4753
+  }
+ },
+ {
+  "id": "shanghai-003",
+  "takenAt": "2026-10-07T05:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2324,
+   "longitude": 121.4721
+  }
+ },
+ {
+  "id": "shanghai-004",
+  "takenAt": "2026-10-07T06:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2308,
+   "longitude": 121.4741
+  }
+ },
+ {
+  "id": "shanghai-005",
+  "takenAt": "2026-10-07T07:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2292,
+   "longitude": 121.4761
+  }
+ },
+ {
+  "id": "shanghai-006",
+  "takenAt": "2026-10-07T08:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.232,
+   "longitude": 121.4729
+  }
+ },
+ {
+  "id": "shanghai-007",
+  "takenAt": "2026-10-07T09:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2304,
+   "longitude": 121.4749
+  }
+ },
+ {
+  "id": "shanghai-008",
+  "takenAt": "2026-10-07T10:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2288,
+   "longitude": 121.4717
+  }
+ },
+ {
+  "id": "shanghai-009",
+  "takenAt": "2026-10-07T11:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2316,
+   "longitude": 121.4737
+  }
+ },
+ {
+  "id": "shanghai-010",
+  "takenAt": "2026-10-07T12:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.23,
+   "longitude": 121.4757
+  }
+ },
+ {
+  "id": "shanghai-011",
+  "takenAt": "2026-10-07T13:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2284,
+   "longitude": 121.4725
+  }
+ },
+ {
+  "id": "shanghai-012",
+  "takenAt": "2026-10-07T14:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2312,
+   "longitude": 121.4745
+  }
+ },
+ {
+  "id": "shanghai-013",
+  "takenAt": "2026-10-07T15:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2296,
+   "longitude": 121.4713
+  }
+ },
+ {
+  "id": "shanghai-014",
+  "takenAt": "2026-10-07T16:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2324,
+   "longitude": 121.4733
+  }
+ },
+ {
+  "id": "shanghai-015",
+  "takenAt": "2026-10-07T17:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2308,
+   "longitude": 121.4753
+  }
+ },
+ {
+  "id": "shanghai-016",
+  "takenAt": "2026-10-07T18:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2292,
+   "longitude": 121.4721
+  }
+ },
+ {
+  "id": "shanghai-017",
+  "takenAt": "2026-10-07T19:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.232,
+   "longitude": 121.4741
+  }
+ },
+ {
+  "id": "shanghai-018",
+  "takenAt": "2026-10-07T20:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2304,
+   "longitude": 121.4761
+  }
+ },
+ {
+  "id": "shanghai-019",
+  "takenAt": "2026-10-07T21:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2288,
+   "longitude": 121.4729
+  }
+ },
+ {
+  "id": "shanghai-020",
+  "takenAt": "2026-10-07T22:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2316,
+   "longitude": 121.4749
+  }
+ },
+ {
+  "id": "shanghai-021",
+  "takenAt": "2026-10-07T23:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.23,
+   "longitude": 121.4717
+  }
+ },
+ {
+  "id": "shanghai-022",
+  "takenAt": "2026-10-08T00:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2284,
+   "longitude": 121.4737
+  }
+ },
+ {
+  "id": "shanghai-023",
+  "takenAt": "2026-10-08T01:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2312,
+   "longitude": 121.4757
+  }
+ },
+ {
+  "id": "shanghai-024",
+  "takenAt": "2026-10-08T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2296,
+   "longitude": 121.4725
+  }
+ },
+ {
+  "id": "shanghai-025",
+  "takenAt": "2026-10-08T03:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2324,
+   "longitude": 121.4745
+  }
+ },
+ {
+  "id": "shanghai-026",
+  "takenAt": "2026-10-08T04:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2308,
+   "longitude": 121.4713
+  }
+ },
+ {
+  "id": "shanghai-027",
+  "takenAt": "2026-10-08T05:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2292,
+   "longitude": 121.4733
+  }
+ },
+ {
+  "id": "shanghai-028",
+  "takenAt": "2026-10-08T06:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.232,
+   "longitude": 121.4753
+  }
+ },
+ {
+  "id": "shanghai-029",
+  "takenAt": "2026-10-08T07:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2304,
+   "longitude": 121.4721
+  }
+ },
+ {
+  "id": "shanghai-030",
+  "takenAt": "2026-10-08T08:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2288,
+   "longitude": 121.4741
+  }
+ },
+ {
+  "id": "shanghai-031",
+  "takenAt": "2026-10-08T09:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2316,
+   "longitude": 121.4761
+  }
+ },
+ {
+  "id": "shanghai-032",
+  "takenAt": "2026-10-08T10:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.23,
+   "longitude": 121.4729
+  }
+ },
+ {
+  "id": "shanghai-033",
+  "takenAt": "2026-10-08T11:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2284,
+   "longitude": 121.4749
+  }
+ },
+ {
+  "id": "shanghai-034",
+  "takenAt": "2026-10-08T12:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2312,
+   "longitude": 121.4717
+  }
+ },
+ {
+  "id": "shanghai-035",
+  "takenAt": "2026-10-08T13:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2296,
+   "longitude": 121.4737
+  }
+ },
+ {
+  "id": "shanghai-036",
+  "takenAt": "2026-10-08T14:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2324,
+   "longitude": 121.4757
+  }
+ },
+ {
+  "id": "shanghai-037",
+  "takenAt": "2026-10-08T15:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2308,
+   "longitude": 121.4725
+  }
+ },
+ {
+  "id": "shanghai-038",
+  "takenAt": "2026-10-08T16:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2292,
+   "longitude": 121.4745
+  }
+ },
+ {
+  "id": "shanghai-039",
+  "takenAt": "2026-10-08T17:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.232,
+   "longitude": 121.4713
+  }
+ },
+ {
+  "id": "shanghai-040",
+  "takenAt": "2026-10-08T18:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2304,
+   "longitude": 121.4733
+  }
+ },
+ {
+  "id": "shanghai-041",
+  "takenAt": "2026-10-08T19:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2288,
+   "longitude": 121.4753
+  }
+ },
+ {
+  "id": "shanghai-042",
+  "takenAt": "2026-10-08T20:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2316,
+   "longitude": 121.4721
+  }
+ },
+ {
+  "id": "shanghai-043",
+  "takenAt": "2026-10-08T21:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.23,
+   "longitude": 121.4741
+  }
+ },
+ {
+  "id": "shanghai-044",
+  "takenAt": "2026-10-08T22:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2284,
+   "longitude": 121.4761
+  }
+ },
+ {
+  "id": "shanghai-045",
+  "takenAt": "2026-10-08T23:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2312,
+   "longitude": 121.4729
+  }
+ },
+ {
+  "id": "shanghai-046",
+  "takenAt": "2026-10-09T00:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2296,
+   "longitude": 121.4749
+  }
+ },
+ {
+  "id": "shanghai-047",
+  "takenAt": "2026-10-09T01:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2324,
+   "longitude": 121.4717
+  }
+ },
+ {
+  "id": "shanghai-048",
+  "takenAt": "2026-10-09T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2308,
+   "longitude": 121.4737
+  }
+ },
+ {
+  "id": "shanghai-049",
+  "takenAt": "2026-10-09T03:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2292,
+   "longitude": 121.4757
+  }
+ },
+ {
+  "id": "shanghai-050",
+  "takenAt": "2026-10-09T04:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.232,
+   "longitude": 121.4725
+  }
+ },
+ {
+  "id": "shanghai-051",
+  "takenAt": "2026-10-09T05:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2304,
+   "longitude": 121.4745
+  }
+ },
+ {
+  "id": "shanghai-052",
+  "takenAt": "2026-10-09T06:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2288,
+   "longitude": 121.4713
+  }
+ },
+ {
+  "id": "shanghai-053",
+  "takenAt": "2026-10-09T07:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2316,
+   "longitude": 121.4733
+  }
+ },
+ {
+  "id": "shanghai-054",
+  "takenAt": "2026-10-09T08:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.23,
+   "longitude": 121.4753
+  }
+ },
+ {
+  "id": "shanghai-055",
+  "takenAt": "2026-10-09T09:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2284,
+   "longitude": 121.4721
+  }
+ },
+ {
+  "id": "shanghai-056",
+  "takenAt": "2026-10-09T10:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2312,
+   "longitude": 121.4741
+  }
+ },
+ {
+  "id": "shanghai-057",
+  "takenAt": "2026-10-09T11:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2296,
+   "longitude": 121.4761
+  }
+ },
+ {
+  "id": "shanghai-058",
+  "takenAt": "2026-10-09T12:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2324,
+   "longitude": 121.4729
+  }
+ },
+ {
+  "id": "shanghai-059",
+  "takenAt": "2026-10-09T13:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": 31.2308,
+   "longitude": 121.4749
+  }
+ },
+ {
+  "id": "everyday-134-000",
+  "takenAt": "2026-10-11T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-135-000",
+  "takenAt": "2026-10-13T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-136-000",
+  "takenAt": "2026-10-15T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-137-000",
+  "takenAt": "2026-10-17T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-138-000",
+  "takenAt": "2026-10-19T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-139-000",
+  "takenAt": "2026-10-21T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-140-000",
+  "takenAt": "2026-10-23T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-141-000",
+  "takenAt": "2026-10-25T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-142-000",
+  "takenAt": "2026-10-27T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-143-000",
+  "takenAt": "2026-10-29T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "halloween-000",
+  "takenAt": "2026-10-31T08:00:00Z",
+  "labels": [
+   {
+    "identifier": "pumpkin",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "halloween-001",
+  "takenAt": "2026-10-31T08:06:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.868,
+   "longitude": 151.2089
+  }
+ },
+ {
+  "id": "halloween-002",
+  "takenAt": "2026-10-31T08:12:00Z",
+  "labels": [
+   {
+    "identifier": "pumpkin",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8696,
+   "longitude": 151.2109
+  }
+ },
+ {
+  "id": "halloween-003",
+  "takenAt": "2026-10-31T08:18:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8668,
+   "longitude": 151.2077
+  }
+ },
+ {
+  "id": "halloween-004",
+  "takenAt": "2026-10-31T08:24:00Z",
+  "labels": [
+   {
+    "identifier": "pumpkin",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8684,
+   "longitude": 151.2097
+  }
+ },
+ {
+  "id": "halloween-005",
+  "takenAt": "2026-10-31T08:30:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.87,
+   "longitude": 151.2117
+  }
+ },
+ {
+  "id": "halloween-006",
+  "takenAt": "2026-10-31T08:36:00Z",
+  "labels": [
+   {
+    "identifier": "pumpkin",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8672,
+   "longitude": 151.2085
+  }
+ },
+ {
+  "id": "halloween-007",
+  "takenAt": "2026-10-31T08:42:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8688,
+   "longitude": 151.2105
+  }
+ },
+ {
+  "id": "halloween-008",
+  "takenAt": "2026-10-31T08:48:00Z",
+  "labels": [
+   {
+    "identifier": "pumpkin",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8704,
+   "longitude": 151.2073
+  }
+ },
+ {
+  "id": "halloween-009",
+  "takenAt": "2026-10-31T08:54:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8676,
+   "longitude": 151.2093
+  }
+ },
+ {
+  "id": "halloween-010",
+  "takenAt": "2026-10-31T09:00:00Z",
+  "labels": [
+   {
+    "identifier": "pumpkin",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8692,
+   "longitude": 151.2113
+  }
+ },
+ {
+  "id": "halloween-011",
+  "takenAt": "2026-10-31T09:06:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2081
+  }
+ },
+ {
+  "id": "halloween-012",
+  "takenAt": "2026-10-31T09:12:00Z",
+  "labels": [
+   {
+    "identifier": "pumpkin",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.868,
+   "longitude": 151.2101
+  }
+ },
+ {
+  "id": "halloween-013",
+  "takenAt": "2026-10-31T09:18:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8696,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "halloween-014",
+  "takenAt": "2026-10-31T09:24:00Z",
+  "labels": [
+   {
+    "identifier": "pumpkin",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8668,
+   "longitude": 151.2089
+  }
+ },
+ {
+  "id": "halloween-015",
+  "takenAt": "2026-10-31T09:30:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8684,
+   "longitude": 151.2109
+  }
+ },
+ {
+  "id": "halloween-016",
+  "takenAt": "2026-10-31T09:36:00Z",
+  "labels": [
+   {
+    "identifier": "pumpkin",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.87,
+   "longitude": 151.2077
+  }
+ },
+ {
+  "id": "halloween-017",
+  "takenAt": "2026-10-31T09:42:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8672,
+   "longitude": 151.2097
+  }
+ },
+ {
+  "id": "everyday-144-000",
+  "takenAt": "2026-11-02T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-145-000",
+  "takenAt": "2026-11-04T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-146-000",
+  "takenAt": "2026-11-06T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-147-000",
+  "takenAt": "2026-11-08T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-148-000",
+  "takenAt": "2026-11-10T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-149-000",
+  "takenAt": "2026-11-12T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-150-000",
+  "takenAt": "2026-11-14T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-151-000",
+  "takenAt": "2026-11-16T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-152-000",
+  "takenAt": "2026-11-18T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-153-000",
+  "takenAt": "2026-11-20T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-154-000",
+  "takenAt": "2026-11-22T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-155-000",
+  "takenAt": "2026-11-24T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-156-000",
+  "takenAt": "2026-11-26T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-157-000",
+  "takenAt": "2026-11-28T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-158-000",
+  "takenAt": "2026-11-30T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-159-000",
+  "takenAt": "2026-12-02T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-160-000",
+  "takenAt": "2026-12-04T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-161-000",
+  "takenAt": "2026-12-06T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-162-000",
+  "takenAt": "2026-12-08T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-163-000",
+  "takenAt": "2026-12-10T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-164-000",
+  "takenAt": "2026-12-12T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-165-000",
+  "takenAt": "2026-12-14T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-166-000",
+  "takenAt": "2026-12-16T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-167-000",
+  "takenAt": "2026-12-18T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-168-000",
+  "takenAt": "2026-12-20T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-169-000",
+  "takenAt": "2026-12-22T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "christmas-eve-000",
+  "takenAt": "2026-12-24T08:00:00Z",
+  "labels": [
+   {
+    "identifier": "christmas_tree",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "christmas-eve-001",
+  "takenAt": "2026-12-24T08:05:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.868,
+   "longitude": 151.2089
+  }
+ },
+ {
+  "id": "christmas-eve-002",
+  "takenAt": "2026-12-24T08:10:00Z",
+  "labels": [
+   {
+    "identifier": "christmas_tree",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8696,
+   "longitude": 151.2109
+  }
+ },
+ {
+  "id": "christmas-eve-003",
+  "takenAt": "2026-12-24T08:15:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8668,
+   "longitude": 151.2077
+  }
+ },
+ {
+  "id": "christmas-eve-004",
+  "takenAt": "2026-12-24T08:20:00Z",
+  "labels": [
+   {
+    "identifier": "christmas_tree",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8684,
+   "longitude": 151.2097
+  }
+ },
+ {
+  "id": "christmas-eve-005",
+  "takenAt": "2026-12-24T08:25:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.87,
+   "longitude": 151.2117
+  }
+ },
+ {
+  "id": "christmas-eve-006",
+  "takenAt": "2026-12-24T08:30:00Z",
+  "labels": [
+   {
+    "identifier": "christmas_tree",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8672,
+   "longitude": 151.2085
+  }
+ },
+ {
+  "id": "christmas-eve-007",
+  "takenAt": "2026-12-24T08:35:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8688,
+   "longitude": 151.2105
+  }
+ },
+ {
+  "id": "christmas-eve-008",
+  "takenAt": "2026-12-24T08:40:00Z",
+  "labels": [
+   {
+    "identifier": "christmas_tree",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8704,
+   "longitude": 151.2073
+  }
+ },
+ {
+  "id": "christmas-eve-009",
+  "takenAt": "2026-12-24T08:45:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8676,
+   "longitude": 151.2093
+  }
+ },
+ {
+  "id": "christmas-eve-010",
+  "takenAt": "2026-12-24T08:50:00Z",
+  "labels": [
+   {
+    "identifier": "christmas_tree",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8692,
+   "longitude": 151.2113
+  }
+ },
+ {
+  "id": "christmas-eve-011",
+  "takenAt": "2026-12-24T08:55:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2081
+  }
+ },
+ {
+  "id": "christmas-eve-012",
+  "takenAt": "2026-12-24T09:00:00Z",
+  "labels": [
+   {
+    "identifier": "christmas_tree",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.868,
+   "longitude": 151.2101
+  }
+ },
+ {
+  "id": "christmas-eve-013",
+  "takenAt": "2026-12-24T09:05:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8696,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "christmas-eve-014",
+  "takenAt": "2026-12-24T09:10:00Z",
+  "labels": [
+   {
+    "identifier": "christmas_tree",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8668,
+   "longitude": 151.2089
+  }
+ },
+ {
+  "id": "christmas-day-000",
+  "takenAt": "2026-12-24T22:00:00Z",
+  "labels": [
+   {
+    "identifier": "christmas_tree",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "christmas-day-001",
+  "takenAt": "2026-12-24T22:05:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.868,
+   "longitude": 151.2089
+  }
+ },
+ {
+  "id": "christmas-day-002",
+  "takenAt": "2026-12-24T22:10:00Z",
+  "labels": [
+   {
+    "identifier": "christmas_tree",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8696,
+   "longitude": 151.2109
+  }
+ },
+ {
+  "id": "christmas-day-003",
+  "takenAt": "2026-12-24T22:15:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8668,
+   "longitude": 151.2077
+  }
+ },
+ {
+  "id": "christmas-day-004",
+  "takenAt": "2026-12-24T22:20:00Z",
+  "labels": [
+   {
+    "identifier": "christmas_tree",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8684,
+   "longitude": 151.2097
+  }
+ },
+ {
+  "id": "christmas-day-005",
+  "takenAt": "2026-12-24T22:25:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.87,
+   "longitude": 151.2117
+  }
+ },
+ {
+  "id": "christmas-day-006",
+  "takenAt": "2026-12-24T22:30:00Z",
+  "labels": [
+   {
+    "identifier": "christmas_tree",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8672,
+   "longitude": 151.2085
+  }
+ },
+ {
+  "id": "christmas-day-007",
+  "takenAt": "2026-12-24T22:35:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8688,
+   "longitude": 151.2105
+  }
+ },
+ {
+  "id": "christmas-day-008",
+  "takenAt": "2026-12-24T22:40:00Z",
+  "labels": [
+   {
+    "identifier": "christmas_tree",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8704,
+   "longitude": 151.2073
+  }
+ },
+ {
+  "id": "christmas-day-009",
+  "takenAt": "2026-12-24T22:45:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8676,
+   "longitude": 151.2093
+  }
+ },
+ {
+  "id": "christmas-day-010",
+  "takenAt": "2026-12-24T22:50:00Z",
+  "labels": [
+   {
+    "identifier": "christmas_tree",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8692,
+   "longitude": 151.2113
+  }
+ },
+ {
+  "id": "christmas-day-011",
+  "takenAt": "2026-12-24T22:55:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2081
+  }
+ },
+ {
+  "id": "christmas-day-012",
+  "takenAt": "2026-12-24T23:00:00Z",
+  "labels": [
+   {
+    "identifier": "christmas_tree",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.868,
+   "longitude": 151.2101
+  }
+ },
+ {
+  "id": "christmas-day-013",
+  "takenAt": "2026-12-24T23:05:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8696,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "christmas-day-014",
+  "takenAt": "2026-12-24T23:10:00Z",
+  "labels": [
+   {
+    "identifier": "christmas_tree",
+    "confidence": 0.9
+   }
+  ],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8668,
+   "longitude": 151.2089
+  }
+ },
+ {
+  "id": "everyday-170-000",
+  "takenAt": "2026-12-28T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ },
+ {
+  "id": "everyday-171-000",
+  "takenAt": "2026-12-30T02:00:00Z",
+  "labels": [],
+  "kind": "photo",
+  "isFavorite": false,
+  "location": {
+   "latitude": -33.8708,
+   "longitude": 151.2069
+  }
+ }
+]

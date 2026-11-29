@@ -4,7 +4,7 @@ An iPhone app that organises your photo library. Lumi reads your photos, recogni
 
 > Lumi comes from "lumen", meaning light: the thing a photo is made of, and also what the app does to your library, showing clearly what is where.
 
-This repo currently holds **design documents only**, no code. It follows the approach of the `nagi-ios` repo: settle decisions on paper first, write the pure logic so it runs on Windows, then open Xcode once a Mac is available and build along the roadmap without re-deciding anything.
+This repo holds the design documents and `LumiCore`, the pure grouping and naming logic with its tests. There is no iOS app yet. It follows the approach of the `nagi-ios` repo: settle decisions on paper first, write the pure logic so it runs on Windows, then open Xcode once a Mac is available and build along the roadmap without re-deciding anything.
 
 ## Decisions made (29 Nov 2026)
 
@@ -59,3 +59,9 @@ A free Apple Developer account is enough to run the app on your own iPhone, but 
 ## Work that can start on Windows now
 
 The `LumiCore` package uses only Foundation, so it can be written and tested with the [Swift toolchain for Windows](https://www.swift.org/install/windows/): event grouping, trip detection, place lookup, the holiday calendar, album naming. This is the part that decides how smart the app is, and it does not need an iPhone to verify. See M1 in the roadmap.
+
+To see it work on the made-up sample library:
+
+```bash
+swift run --package-path Packages/LumiCore lumi-preview fixtures/sample-library.json --language vi
+```

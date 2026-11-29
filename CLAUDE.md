@@ -37,6 +37,10 @@ swift test --package-path Packages/LumiCore
 ```
 
 ```bash
+swift run --package-path Packages/LumiCore lumi-preview fixtures/sample-library.json
+```
+
+```bash
 xcodebuild test -scheme Lumi -destination 'platform=iOS Simulator,name=iPhone 17 Pro'
 ```
 

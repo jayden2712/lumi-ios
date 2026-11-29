@@ -112,7 +112,8 @@ public enum EventBuilder {
             var byHoliday: [Holiday: [PhotoEvent]] = [:]
             var result: [PhotoEvent] = []
             for cluster in clusters {
-                if let match = dominantHoliday(of: records(of: cluster)), match.share > 0.5 {
+                if cluster.photoIDs.count >= config.holidayClusterMinPhotos,
+                   let match = dominantHoliday(of: records(of: cluster)), match.share > 0.5 {
                     byHoliday[match.holiday, default: []].append(cluster)
                 } else if cluster.photoIDs.count >= config.eventMinPhotos {
                     result.append(cluster)

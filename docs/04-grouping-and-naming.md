@@ -72,7 +72,7 @@ Rules:
 
 Implementation notes (`EventBuilder`):
 
-- A cluster belongs to a holiday when more than half of its photos fall on that holiday's local days. The clusters of one holiday are merged first and the photo threshold is applied to the merged event.
+- A cluster belongs to a holiday when it has at least `holidayClusterMinPhotos` photos (default 3) and more than half of them fall on that holiday's local days. The minimum keeps a stray everyday photo taken during a week-long holiday out of the album. The clusters of one holiday are merged first and the photo threshold is applied to the merged event.
 - A trip carries a holiday only when more than `tripHolidayMinShare` of its photos (default 50%) were taken during it.
 - A photo is named after the largest city within `placeRadiusKm` (default 30 km), falling back to the nearest city within 100 km.
 
@@ -152,6 +152,16 @@ Re-running the algorithm after new photos arrive must not produce duplicate albu
 | Exists, status `created` | New photos in the event are added to the album (except photos the user removed) |
 | Exists, status `dismissed` | Do nothing |
 | Key differs but the time spans overlap by more than 50% | Treat as the same event; happens when new photos shift a trip's start date |
+
+## Trying it out
+
+`lumi-preview` prints the albums proposed for a JSON file of photo records:
+
+```bash
+swift run --package-path Packages/LumiCore lumi-preview fixtures/sample-library.json --language vi
+```
+
+`fixtures/sample-library.json` is a made-up library of one person's year in Sydney, written by `tools/make_sample_library.py`. `fixtures/sample-library.expected.json` holds the albums it must produce, and a test compares the two.
 
 ## Fixtures and tests
 
