@@ -41,8 +41,13 @@ One optional task well worth doing in this milestone: export the metadata of the
 ## D1. Design (doable on Windows)
 
 - [ ] Mockups of the screens in [06-screens.md](06-screens.md): Onboarding, Scan, Proposals, Proposal detail, Albums, Settings.
+<<<<<<< Updated upstream
 - [x] `DESIGN.md`: colours (dark, light), type, spacing, components, motion.
 - [ ] Logo and app icon.
+=======
+- [ ] `DESIGN.md`: colours (light, dark), type, spacing, components.
+- [x] Logo and app icon (`design/logo/`).
+>>>>>>> Stashed changes
 
 Done when: the repo owner approves the mockups; `DESIGN.md` is complete enough that M2 can be coded without guessing.
 
