@@ -25,7 +25,7 @@ Write everything that belongs to the repo in English: documents, code, identifie
 ## Code conventions
 
 - One directory per feature: `Features/<Name>/<Name>View.swift`, `<Name>Model.swift`. Files under 400 lines, functions under 50 lines.
-- Colours, fonts and spacing come from `DesignSystem/`. No hard-coded hex values or numbers in views.
+- Colours, fonts, spacing and motion come from `DesignSystem/`, which implements `DESIGN.md`. No hard-coded hex values or numbers in views.
 - Display strings use a String Catalog (`Localizable.xcstrings`), with English as the base and Vietnamese as a translation. Album names are generated in the language the user picks in the app.
 - Handle errors explicitly: no `try?` swallowing errors in the service layer. If scanning fails on one photo, record it and continue; do not stop the whole scan.
 - Test with Swift Testing (`@Test`, `#expect`). Write tests first for everything in `LumiCore`. Fixtures live in `fixtures/`.
