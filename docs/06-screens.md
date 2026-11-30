@@ -1,6 +1,6 @@
 # 06. Screens
 
-A spec of content and behaviour. Appearance (colours, type, spacing) will live in `DESIGN.md` and the mockups, done in step 3 of the plan.
+A spec of content and behaviour. Appearance (colours, type, spacing, motion) lives in [`DESIGN.md`](../DESIGN.md) and the mockups.
 
 UI text below is the English base copy; the Vietnamese translation lives in the String Catalog.
 

@@ -41,7 +41,7 @@ Details for each limit are in [docs/05-photo-library.md](docs/05-photo-library.m
 6. [docs/06-screens.md](docs/06-screens.md): a spec for each screen
 7. [docs/07-roadmap.md](docs/07-roadmap.md): milestones M0 to M5 and their completion criteria
 
-Not here yet: `DESIGN.md` (the design system), screen mockups, a logo. Those come in step 3 of the plan.
+The design system is in [`DESIGN.md`](DESIGN.md). Not here yet: a logo and app icon.
 
 ## Language
 
