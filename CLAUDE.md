@@ -17,8 +17,9 @@ Write everything that belongs to the repo in English: documents, code, identifie
 - `Packages/LumiCore` only does `import Foundation`. No SwiftUI, SwiftData, Photos, Vision or CoreLocation. All pure logic (event grouping, trip detection, place lookup, holidays, naming) lives here and must have unit tests.
 - `LumiCore` does not know `PHAsset`. The service layer converts a `PHAsset` into a `PhotoRecord` (a value type) before handing it to the core.
 - Views do not call system frameworks directly. A view talks to its feature's `@Observable` model; the model talks to services through the protocols in `Lumi/Services/`.
-- Every write to the photo library goes through `AlbumWriter`. Do not call `PHPhotoLibrary.performChanges` anywhere else.
+- Every write to the photo library goes through `AlbumWriter`, with one exception: `PhotoTrasher` (below). Do not call `PHPhotoLibrary.performChanges` anywhere else.
 - `AlbumWriter` does four things only: create the "Lumi" folder, create an album, add photos to an album Lumi created, and remove an album Lumi created. It has no function that deletes a photo, edits a photo, or touches an album that is not Lumi's.
+- `PhotoTrasher` is the only code that may delete photos. It deletes exactly the photos the user ticked on the Tidy up screen, after the user pressed the delete button there and confirmed in the iOS system dialog. Nothing else calls it: no scan, no background task, no default. See "Tidy up" in `docs/05-photo-library.md`.
 - Do not create an album before the user has approved the matching proposal.
 
 ## Code conventions
@@ -59,7 +60,8 @@ The documents in `docs/` were written without a Mac, and the Swift snippets are 
 
 ## Do not
 
-- Do not delete, edit, hide or move the user's photos. No exceptions.
+- Do not edit, hide or move the user's photos. No exceptions.
+- Do not delete a photo on Lumi's own initiative. The only deletion is the opt-in Tidy up action described above, which the repo owner approved on 2026-11-30.
 - Do not send photos, thumbnails, coordinates or content labels off the device. Do not add accounts, analytics, or any network call.
 - Do not download originals from iCloud for analysis (`isNetworkAccessAllowed = false`).
 - Do not try to identify who a person in a photo is.

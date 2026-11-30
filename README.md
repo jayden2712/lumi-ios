@@ -13,7 +13,7 @@ This repo holds the design documents and `LumiCore`, the pure grouping and namin
 | Platform | iOS 26 and later, native SwiftUI | Needs PhotoKit, Vision, SwiftData; same stack as Nagi |
 | Users | The repo owner first, then a few friends and family through TestFlight | Not commercial yet; the architecture keeps the App Store path open |
 | Photo processing | 100% on device | Photos are the most private data on a phone; no cost, no server |
-| Data safety | Only create albums and add photos to albums. Never delete, edit or move a photo | An album in Photos is only a list of references, so everything Lumi does can be undone |
+| Data safety | Create albums and add photos to albums. Never edit or move a photo. Delete only the photos the user ticked on the Tidy up screen, after an iOS confirmation | An album in Photos is only a list of references, so album work can be undone; deleted photos stay in Recently Deleted for 30 days |
 | Who decides | Lumi proposes, the user approves, and only then is an album created | Automatic, but never presumptuous |
 | Where albums go | All inside one folder named "Lumi" in the Photos app | Never mixed with albums you made yourself; to drop Lumi's work, delete one folder |
 | Place names | Looked up in a city table bundled with the app (GeoNames) | No network, photo coordinates never leave the device, testable on Windows |

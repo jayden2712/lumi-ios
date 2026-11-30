@@ -78,6 +78,17 @@ Every write lives in `AlbumWriter`, inside `PHPhotoLibrary.shared().performChang
 
 Deleting an album only deletes the list; the photos stay in the library. Lumi removes only albums whose `localIdentifier` is stored in `AlbumProposal.albumLocalID`, that is, albums it created itself.
 
+## Tidy up: the only deletion
+
+`PhotoTrasher` is a separate service from `AlbumWriter`, so that album code can never reach a delete call. It has one function, which runs `PHAssetChangeRequest.deleteAssets` inside `performChanges` for the asset identifiers the user ticked on the Tidy up screen.
+
+- It is called from one place: the "Delete these instead" button on the Tidy up screen.
+- iOS shows its own confirmation dialog listing the photos; if the user declines, `performChanges` fails and nothing changes. Lumi treats that as a cancel, not an error.
+- Deleted photos go to Recently Deleted in Photos and can be recovered for 30 days.
+- The default action on that screen stays non-destructive: gather the ticked photos into a "To tidy up" album in the Lumi folder (plain `AlbumWriter` work).
+
+To verify on a real device: the exact wording and behaviour of the system dialog, the error returned on decline, and whether deleting a photo that is in iCloud Shared Library behaves differently.
+
 Before writing, `AlbumWriter` checks that the "Lumi" folder still exists (the user may have deleted it in Photos) and recreates it if needed.
 
 The app registers a `PHPhotoLibraryChangeObserver` to learn when the user deletes or renames an album in Photos, and updates `AlbumProposal` to match.
