@@ -11,7 +11,7 @@ The root is a `TabView` with 3 tabs: **Proposals**, **Albums**, **Settings**.
 Three short pages, then the permission dialog.
 
 1. What Lumi does: "Lumi finds the trips and special occasions in your photos and proposes albums for them."
-2. What Lumi does not do: "Lumi never deletes or edits a photo. Your photos never leave your device."
+2. What Lumi does not do: "Lumi never edits a photo and never deletes one on its own. Your photos never leave your device."
 3. Why Full Access is needed, with a "Continue" button that opens the iOS dialog.
 
 States:
@@ -32,19 +32,18 @@ After phase one, if home is not confirmed yet: a card asking "Is your home near 
 
 ## 3. Proposals (main tab)
 
-A list of cards ordered by `confidence`, grouped by year.
+An overview of one year as a loose cluster of photo circles, the "album circle".
 
-Each card:
+- Each proposed album is a circle showing its cover photo. The circle's area follows the photo count, so the biggest album is the biggest circle. The layout is packed organically, not on a grid.
+- Loose photos (photos in no proposal) appear as small dots between the circles.
+- Gestures: pinch to zoom, drag to pan, tap a circle to zoom to it and select it, tap it again or "Show all" to return. Zoom stops at album level; there is no day-level zoom for now.
+- Motion: circles pop in one after another and drift slightly; the background takes a soft glow from the selected album's cover. All of it is off under Reduce Motion.
+- Selecting a circle shows the album name, the explanation (`reason`), the primary button "Create album", "Not an album" (dismiss) and "See photos" (opens Proposal detail).
+- With nothing selected, the panel shows the album count and two rows: "27 loose photos" (opens Loose photos) and "14 photos to tidy up" (opens Tidy up).
+- A year switcher at the top.
+- Accessibility: every circle is a button with the album name and photo count; zoom in and zoom out buttons mirror the pinch gesture.
 
-- Album name.
-- Subtitle: date range, photo count.
-- A strip of 4 to 5 preview photos (favourites first, spread evenly over time).
-- The explanation (`reason`).
-- Primary button "Create album"; secondary button "Dismiss".
-
-At the top: a kind filter (All, Trips, Holidays, Events) and a "Create all" button with confirmation ("Create 23 albums in the Lumi folder?").
-
-Weak proposals are collected under "Show 41 smaller proposals".
+Weak proposals are the smallest circles; when there are many, they are collected behind "Show 41 smaller proposals".
 
 Empty states:
 
@@ -61,6 +60,23 @@ Empty states:
 - A fixed button at the bottom: "Create album (312 photos)".
 
 After creating: a short message "Created in the Lumi folder" with an "Undo" button for a few seconds.
+
+## 4a. Loose photos
+
+Photos that fit no proposal. Nothing here is hidden or deleted.
+
+- The count, and the line "They stay in your library exactly as they are."
+- "Could join an album": loose photos close in time and place to a proposal or album, each with an "Add" button.
+- "Odds and ends": the rest, as a grid.
+- Actions: "Gather by season" (creates albums such as "Loose photos, Spring 2026" in the Lumi folder, after approval like any other album) and "Leave them".
+
+## 4b. Tidy up
+
+Suggestions only. Lumi ticks its suggestions by default; the user can untick any of them.
+
+- Sections: "Screenshots and documents" and "Near-duplicates". In each near-duplicate set the best shot is marked "Best shot, kept" and is not ticked.
+- Primary button: "Gather 13 into 'To tidy up'" (an album in the Lumi folder; non-destructive).
+- Secondary, destructive button: "Delete these 13 instead", with the note "iPhone asks you to confirm. Deleted photos stay in Recently Deleted for 30 days." See "Tidy up" in [05-photo-library.md](05-photo-library.md).
 
 ## 5. Albums (tab)
 
@@ -83,4 +99,4 @@ The albums Lumi has created, newest first.
 
 ## Shared components (built in M2)
 
-`ProposalCard`, `PhotoStrip`, `PhotoGrid`, `ScanProgressBar`, `ReasonLabel`, `EmptyState`, `PrimaryButton`, `ConfirmSheet`. Each has a Preview with fake data.
+`AlbumCircle`, `CircleCluster`, `PhotoStrip`, `PhotoGrid`, `ScanProgressBar`, `ReasonLabel`, `EmptyState`, `PrimaryButton`, `ConfirmSheet`. Each has a Preview with fake data.

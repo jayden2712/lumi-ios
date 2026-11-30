@@ -65,7 +65,8 @@ Done when: an empty app runs on a real iPhone, shows the photo permission dialog
 - [ ] `PhotoLibraryService`: access, metadata reading, thumbnails.
 - [ ] `LibraryScanner` phase one (metadata), with progress, cancel and resume.
 - [ ] `ProposalEngine` calling `LumiCore`.
-- [ ] Scan screen, home confirmation, Proposals tab, Proposal detail (view only).
+- [ ] `LumiCore`: circle packing for the album circle (`CircleLayout`), loose-photo sorting (`LooseSorter`), both with unit tests.
+- [ ] Scan screen, home confirmation, Proposals tab (album circle with pinch, drag and tap), Proposal detail (view only), Loose photos (view only).
 - [ ] Run on the real library, tune the thresholds in `GroupingConfig`, and record the chosen values and reasons in document 04.
 
 Done when: on the repo owner's iPhone, every big trip the owner remembers appears in the list with the right place and month in its name.
@@ -75,11 +76,13 @@ Done when: on the repo owner's iPhone, every big trip the owner remembers appear
 - [ ] `AlbumWriter`: the "Lumi" folder, create album, add photos, remove album.
 - [ ] Actions on a proposal: create, rename, remove photos, merge, dismiss, undo.
 - [ ] Albums tab.
+- [ ] Loose photos actions: add to an album, gather by season.
+- [ ] Tidy up, part one: screenshots (from asset metadata), gather into "To tidy up", and `PhotoTrasher` for the opt-in delete.
 - [ ] Incremental scan using the library change marker; new photos go into existing albums.
 - [ ] `PHPhotoLibraryChangeObserver`: keep up when the user deletes or renames an album in Photos.
 - [ ] Manual test on a real device following a script: create, undo, delete an album in Photos, delete the Lumi folder, rescan.
 
-Done when: 10 albums are created from proposals and visible in Photos; all are removed; the library's photo count is the same before and after.
+Done when: 10 albums are created from proposals and visible in Photos; all are removed; the library's photo count is the same before and after. Separately, deleting 3 test screenshots through Tidy up shows the iOS dialog and moves exactly those 3 to Recently Deleted.
 
 ## M4. Understand content
 
@@ -88,6 +91,7 @@ Done when: 10 albums are created from proposals and visible in Photos; all are r
 - [ ] `LibraryScanner` phase two (content), batched, with thermal control.
 - [ ] Album names carry themes; holidays gain confidence from content.
 - [ ] Settings: holiday toggles, detail-level slider.
+- [ ] Tidy up, part two: near-duplicate sets with a best shot (to verify: Vision feature prints on thumbnails).
 
 Done when: a Christmas album and at least one themed album (beach, snow, birthday) are proposed correctly on the real library.
 

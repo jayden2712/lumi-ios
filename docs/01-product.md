@@ -40,18 +40,21 @@ Photo content (what Vision sees) is used to recognise the theme and make the alb
 - Proposal review screen: create, rename, remove photos, merge, dismiss.
 - Create albums in the "Lumi" folder; undo (remove the album just created).
 - Ignore screenshots when grouping events.
+- Loose photos: photos that fit no proposal are shown, never hidden. Lumi suggests adding them to a nearby album or gathering them by season; the user may also leave them alone.
+- Tidy up: Lumi suggests screenshots and near-duplicates (keeping the best shot of each set). The user ticks photos and either gathers them into a "To tidy up" album or lets Lumi delete them after an iOS confirmation.
 
 ### After the MVP (under consideration, not scheduled)
 
 - More natural album names using on-device Foundation Models (iPhones that support Apple Intelligence).
 - Theme albums across time: "Food", "Pets", "Sunsets".
-- Clean-up suggestions: duplicates, blurry photos, old screenshots. Suggestions only; the user does any deleting in Photos.
+- More tidy-up kinds: blurry photos, old documents and receipts.
 - The user's own rules: "photos taken at this address always go into the Grandma's house album".
 - Background scanning while the device is charging.
 
 ## Not doing
 
-- No deleting, editing, hiding or moving of photos.
+- No editing, hiding or moving of photos.
+- No deleting unless the user ticked the photos on the Tidy up screen and confirmed. Lumi never deletes on its own.
 - No touching albums the user made.
 - No sending photos or information about photos off the device.
 - No identifying who people in photos are.
@@ -59,7 +62,7 @@ Photo content (what Vision sees) is used to recognise the theme and make the alb
 
 ## Experience principles
 
-1. **Never lose a photo.** Everything Lumi does can be undone by deleting an album, and deleting an album does not delete photos.
+1. **Never lose a photo by surprise.** Album work can be undone by deleting an album, and deleting an album does not delete photos. The one destructive action, deleting ticked photos in Tidy up, is opt-in, confirmed by iOS, and recoverable from Recently Deleted for 30 days.
 2. **Automatic, but never presumptuous.** Lumi proposes; it creates an album only after the user approves.
 3. **Few and right beats many and messy.** Missing a small event is better than proposing 400 fragmentary albums. Events below the photo-count threshold are not proposed.
 4. **An album name should make sense when read aloud.** If there is not enough evidence for a good name, use an honest one built from place and date; do not invent a theme.

@@ -87,6 +87,10 @@ protocol AlbumWriter: Sendable {
     func addAssets(_ assetIDs: [String], toAlbum albumID: String) async throws
     func removeAlbum(_ albumID: String) async throws      // Lumi's own albums only; never deletes photos
 }
+
+protocol PhotoTrasher: Sendable {
+    func deletePhotos(_ assetIDs: [String]) async throws   // Tidy up only; iOS shows its own confirmation dialog
+}
 ```
 
 `ProposalEngine` is the glue: it reads `AssetAnalysis` from the store, converts it to `[PhotoRecord]`, calls `LumiCore.EventBuilder` and `AlbumNamer`, then reconciles the result with existing `AlbumProposal` rows (see "Stability across scans" in [04-grouping-and-naming.md](04-grouping-and-naming.md)).
@@ -107,6 +111,6 @@ protocol AlbumWriter: Sendable {
 
 ## Privacy
 
-- Info.plist declares `NSPhotoLibraryUsageDescription` with an honest explanation: read photos to group them, create albums, delete nothing.
+- Info.plist declares `NSPhotoLibraryUsageDescription` with an honest explanation: read photos to group them, create albums, and delete only the photos the user picks in Tidy up.
 - The app needs no network entitlement. The privacy manifest declares "no data collected".
 - The city table ships inside the app, so turning coordinates into place names calls no service.
